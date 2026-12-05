@@ -1,7 +1,9 @@
-# Generated evidence is byte-verified; never rewrite its line endings on checkout.
+# Generated and downloaded evidence is byte-verified; preserve its line endings.
 public/generated/**/*.ply -text
 public/generated/**/*.bin -text
 public/generated/**/training.txt -text
+public/data/**/*.json -text
+public/data/**/*.geojson -text
 scripts/build-daming-concept.py text eol=lf
 scripts/train-daming-concept.mjs text eol=lf
 scripts/package-daming-concept.py text eol=lf

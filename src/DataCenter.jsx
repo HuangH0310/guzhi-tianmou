@@ -1,13 +1,18 @@
 import { sourceLabel } from "./presentation.js";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Upload, Download, Database, FileCheck2, ExternalLink, RotateCcw, AlertCircle } from "lucide-react";
 import { DATASETS, download, serializeProject, restoreProject, asGeoJson, LAYER_FILE_LIMIT, PROJECT_FILE_LIMIT } from "./project.js";
 import { parseGeoJson } from "./geodata.js";
+import OpenHeritageLibrary from "./OpenHeritageLibrary.jsx";
+import { openHeritageSource } from "./openHeritage.js";
 
-export function DataCenter({ project, onImport, onMetadata, onRestore, onReset, onLoadReference, saveStatus }) {
+export function DataCenter({ project, onImport, onMetadata, onRestore, onReset, onLoadReference, onLoadHeritage, onViewSite, saveStatus }) {
   const [notice, setNotice] = useState(null);
   const [busy, setBusy] = useState("");
   const [resetConfirm, setResetConfirm] = useState(false);
+  const [view, setView] = useState(() => new URLSearchParams(window.location.hash.split("?")[1]).get("view") === "heritage" ? "heritage" : "project");
+  useEffect(() => { const change = () => setView(new URLSearchParams(window.location.hash.split("?")[1]).get("view") === "heritage" ? "heritage" : "project"); window.addEventListener("hashchange", change); return () => window.removeEventListener("hashchange", change); }, []);
+  const chooseView = (next) => { setView(next); window.location.hash = next === "heritage" ? "data?view=heritage" : "data"; };
   async function importFile(kind, file) {
     if (!file) return;
     setBusy(kind); setNotice(null);
@@ -22,11 +27,11 @@ export function DataCenter({ project, onImport, onMetadata, onRestore, onReset, 
     } catch (error) { setNotice({ error: true, message: error.message }); }
     finally { setBusy(""); }
   }
-  return <div className="page-scroll">
+  const heading = <><div className="page-title"><div><span className="eyebrow">DATA WORKSPACE</span><h1>数据中心</h1></div><div className="button-row"><label className="button"><Upload size={16} />恢复项目<input type="file" accept=".json" disabled={Boolean(busy)} onChange={(e) => { importFile("project", e.target.files[0]); e.target.value = ""; }} /></label><button className="button primary" onClick={() => download("古址天眸-项目.json", serializeProject(project))}><Download size={16} />备份项目</button></div></div><div className="tabs data-workspace-tabs" role="tablist" aria-label="数据工作区"><button role="tab" aria-selected={view === "project"} onClick={() => chooseView("project")}>项目数据</button><button role="tab" aria-selected={view === "heritage"} onClick={() => chooseView("heritage")}>开放遗产库 <span className="count-tag">{openHeritageSource.recordCount}</span></button></div>{notice && <div className={`notice ${notice.error ? "error" : "success"}`} role={notice.error ? "alert" : "status"}><AlertCircle size={17} />{notice.message}</div>}</>;
+  if (view === "heritage") return <div className="page-scroll">{heading}<OpenHeritageLibrary project={project} onLoadHeritage={onLoadHeritage} onViewSite={onViewSite} /></div>;
+  return <div className="page-scroll">{heading}
     <section className="public-reference-loader"><div><span className="eyebrow">OPEN HERITAGE DATA</span><h2>把更多遗产带入项目</h2><p>北京故宫、慕田峪长城与莫高窟的公开参考位置，附逐点来源。追加到现有项目，不替换已有记录；不是测绘点或保护边界。</p></div><button className="button" disabled={Boolean(busy)} onClick={() => { try { const added = onLoadReference(); setNotice({ message: added ? "已追加 " + added + " 处公开参考点，可在地图、环境总览和公众共建中选择。" : "这些公开参考点已在项目中，未重复加入。" }); } catch (error) { setNotice({ error: true, message: error.message }); } }}><Database size={16} />载入公开遗产点位</button></section>
-    <div className="page-title"><div><span className="eyebrow">DATA WORKSPACE</span><h1>数据中心</h1></div><div className="button-row"><label className="button"><Upload size={16} />恢复项目<input type="file" accept=".json" disabled={Boolean(busy)} onChange={(e) => { importFile("project", e.target.files[0]); e.target.value = ""; }} /></label><button className="button primary" onClick={() => download("古址天眸-项目.json", serializeProject(project))}><Download size={16} />备份项目</button></div></div>
     <div className="summary-strip"><div><Database /><span>已接入图层<strong>{DATASETS.filter(({ id }) => project.datasets[id].length).length}<small> / 5</small></strong></span></div><div><FileCheck2 /><span>坐标参考<strong className="text-metric">WGS84 · EPSG:4326</strong></span></div><div><span>存储位置<strong className="text-metric">此设备浏览器</strong><small>{saveStatus}</small></span></div></div>
-    {notice && <div className={`notice ${notice.error ? "error" : "success"}`} role={notice.error ? "alert" : "status"}><AlertCircle size={17} />{notice.message}</div>}
     <section className="section"><div className="section-heading"><h2>项目图层</h2><span className="muted">GeoJSON ≤ 15 MB · 项目备份 ≤ 100 MB</span></div>
       <div className="dataset-table">{DATASETS.map(({ id, title, geometry, purpose, template }) => <article className="dataset" key={id}>
         <div className={`dataset-symbol ${id}`}><Database size={21} /></div><div className="dataset-body"><div className="dataset-name"><h3>{title}</h3><span className={`badge ${project.datasets[id].length ? "green" : "gray"}`}>{project.datasets[id].length ? `${project.datasets[id].length} 个要素` : "待接入"}</span></div><div className="muted truncate" title={sourceLabel(project.sources[id].name)}>{sourceLabel(project.sources[id].name)}</div><small>{geometry} · {purpose}{project.sources[id].sha256 && ` · SHA-256 ${project.sources[id].sha256.slice(0, 12)}`}</small>

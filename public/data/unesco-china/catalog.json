@@ -1,0 +1,4495 @@
+{
+  "source": {
+    "schema": 1,
+    "id": "unesco-whc001-china",
+    "publisher": "UNESCO",
+    "dataset": "whc001",
+    "title": "中国世界遗产项目与组成部分",
+    "datasetUrl": "https://data.unesco.org/explore/dataset/whc001/information/",
+    "requestUrl": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/records?select=id_no%2Cname_zh%2Cname_en%2Cshort_description_zh%2Cshort_description_en%2Cdate_inscribed%2Csecondary_dates%2Cdanger%2Cdate_end%2Carea_hectares%2Ccriteria_txt%2Ccategory%2Cstates_names%2Ciso_codes%2Ctransboundary%2Ccomponents_list%2Ccomponents_count%2Cgeo_point_2d%2Ccoordinates&where=iso_codes%3D%27CN%27&limit=100&order_by=date_inscribed%2Cid_no",
+    "metadataUrl": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "UNESCO / UNESCO DataHub, World Heritage List (whc001)",
+    "retrievedAt": "2026-12-05T20:24:37.686615+00:00",
+    "sourceModifiedAt": "2026-12-02T18:24:35+00:00",
+    "sourceDataProcessedAt": "2026-12-02T18:24:35+00:00",
+    "rawUrl": "/data/unesco-china/source-response.json",
+    "rawSha256": "1e42e1172a0ea1b73434f7a06f356f4fc5206905d83bd931522a5ab0730d5a40",
+    "metadataSha256": "5b33140df73d5057d3219ca3332329d1fed279c31bfd4c358d11c9a31c742a40",
+    "recordCount": 61,
+    "componentCount": 299,
+    "changes": "Filtered CN membership; selected data fields; stripped description HTML; normalized component records; selected Chinese component-name translations. Original text, fields and coordinates retained in source-response.json.",
+    "coordinateRole": "Listed component reference points in WGS84; accuracy and survey precision are not supplied. Aggregate property points are retained as source metadata only and are never used as site markers. Multi-country properties contain components outside China.",
+    "imageRights": "Data license does not grant rights to UNESCO photographs. Bundled Wikimedia photographs have separate per-image licenses.",
+    "notSurveyed": true,
+    "notProtectionBoundaries": true,
+    "notRealtime": true
+  },
+  "records": [
+    {
+      "id": "437",
+      "name": "泰山",
+      "nameOriginalZh": "泰山",
+      "nameEn": "Mount Taishan",
+      "summary": "近两千年来，庄严神圣的泰山一直是帝王朝拜的对象。山中的人文杰作与自然景观完美和谐地融合在一起。泰山一直是中国艺术家和学者的精神源泉，是古代中国文明和信仰的象征。",
+      "summaryLanguage": "zh",
+      "category": "Mixed",
+      "inscribedYear": 1987,
+      "secondaryDates": "1987",
+      "criteria": "(i)(ii)(iii)(iv)(v)(vii)",
+      "areaHectares": 25000.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-437",
+          "ref": "437",
+          "name": "Mount Taishan",
+          "nameOriginal": "Mount Taishan",
+          "lng": 117.1,
+          "lat": 36.26667,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/437/",
+      "aggregatePoint": {
+        "lon": 117.1,
+        "lat": 36.26667
+      }
+    },
+    {
+      "id": "438",
+      "name": "长城",
+      "nameOriginalZh": "长城",
+      "nameEn": "The Great Wall",
+      "summary": "公元前约220年，秦始皇下令将早期修建的一些分散的防御工事连接成一个完整的防御系统，用以抵抗来自北方的侵略。长城的修建一直持续到明代（1368至1644年），终于建成为世界上最大的军事设施。长城在建筑学上的价值，足以与其在历史和战略上的重要性相媲美。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1987,
+      "secondaryDates": "1987",
+      "criteria": "(i)(ii)(iii)(iv)",
+      "areaHectares": 2151.55,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 3,
+      "components": [
+        {
+          "id": "whc-438-001",
+          "ref": "438-001",
+          "name": "Badaling",
+          "nameOriginal": "Badaling",
+          "lng": 116.016666667,
+          "lat": 40.35,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-438-003",
+          "ref": "438-003",
+          "name": "Jiayuguan",
+          "nameOriginal": "Jiayuguan",
+          "lng": 98.225,
+          "lat": 39.8,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-438-002",
+          "ref": "438-002",
+          "name": "Shanhaiguan",
+          "nameOriginal": "Shanhaiguan",
+          "lng": 119.792562,
+          "lat": 39.967687,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/438/",
+      "aggregatePoint": {
+        "lon": 111.34474288899999,
+        "lat": 40.039229
+      }
+    },
+    {
+      "id": "439",
+      "name": "明清故宫（北京故宫、沈阳故宫）",
+      "nameOriginalZh": "明清故宫（北京故宫、沈阳故宫）",
+      "nameEn": "Imperial Palaces of the Ming and Qing Dynasties in Beijing and Shenyang",
+      "summary": "北京故宫于1987年被列入《世界遗产名录》，沈阳故宫作为其扩展项目也被列入其中，目前称为明清故宫（北京故宫和沈阳故宫）。北京故宫作为五个世纪（1416-1911）最高皇权的皇宫， 包含近一万间房间及其家具陈设与工艺，众多殿宇及花园景观， 是明清两朝中华文明的无价见证。沈阳清朝故宫建于1625-1626年至1783年间，共有114座建筑，其中包括一个极为珍贵的藏书馆。沈阳故宫是统治中国的最后一个朝代在将权力扩大到全国中心、迁都北京之前，朝代建立的见证，后来成为北京故宫的附属皇宫建筑。这座雄伟的建筑为清朝历史以及满族和中国北方其他部族的文化传统提供了重要的历史见证。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1987,
+      "secondaryDates": "1987, 2004",
+      "criteria": "(i)(ii)(iii)(iv)",
+      "areaHectares": 84.96,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-439-002",
+          "ref": "439-002",
+          "name": "沈阳故宫",
+          "nameOriginal": "The Imperial Palace of the Qing Dynasty in Shenyang",
+          "lng": 123.455942,
+          "lat": 41.797163,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-439-001",
+          "ref": "439-001",
+          "name": "北京故宫",
+          "nameOriginal": "The Imperial Palace of the Ming and Qing Dynasties in Beijing",
+          "lng": 116.397151,
+          "lat": 39.917118,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/439/",
+      "aggregatePoint": {
+        "lon": 119.9265465,
+        "lat": 40.8571405
+      }
+    },
+    {
+      "id": "440",
+      "name": "莫高窟",
+      "nameOriginalZh": "莫高窟",
+      "nameEn": "Mogao Caves",
+      "summary": "莫高窟地处丝绸之路的一个战略要点。它不仅是东西方贸易的中转站，同时也是宗教、文化和知识的交汇处。莫高窟的492个小石窟和洞穴庙宇，以其雕像和壁画闻名于世，展示了延续千年的佛教艺术。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1987,
+      "secondaryDates": "1987",
+      "criteria": "(i)(ii)(iii)(iv)(v)",
+      "areaHectares": 23392.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-440",
+          "ref": "440",
+          "name": "Mogao Caves",
+          "nameOriginal": "Mogao Caves",
+          "lng": 94.81667,
+          "lat": 40.13333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/440/",
+      "aggregatePoint": {
+        "lon": 94.81667,
+        "lat": 40.13333
+      }
+    },
+    {
+      "id": "441",
+      "name": "秦始皇陵及兵马俑坑",
+      "nameOriginalZh": "秦始皇陵及兵马俑坑",
+      "nameEn": "Mausoleum of the First Qin Emperor",
+      "summary": "毫无疑问，如果不是1974年被发现，这座考古遗址中的成千上万件陶俑将依旧沉睡于地下。第一位统一中国的皇帝秦始皇，殁于公元前210年，葬于陵墓的中心，在他周围围绕着那些著名的陶俑。结构复杂的秦始皇陵是仿照其生前的都城——咸阳的格局而设计建造的。小陶佣形态各异，连同他们的战马、战车和武器，成为现实主义的完美杰作，同时也具有极高的历史价值。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1987,
+      "secondaryDates": "1987",
+      "criteria": "(i)(iii)(iv)",
+      "areaHectares": 244.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-441-002",
+          "ref": "441-002",
+          "name": "兵马俑坑",
+          "nameOriginal": "Pits of Terracotta Army",
+          "lng": 109.273444445,
+          "lat": 34.3851944444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-441-001",
+          "ref": "441-001",
+          "name": "秦始皇陵",
+          "nameOriginal": "Mausoleum of the First Qin Emperor",
+          "lng": 109.253666667,
+          "lat": 34.3814166667,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/441/",
+      "aggregatePoint": {
+        "lon": 109.263555556,
+        "lat": 34.383305555549995
+      }
+    },
+    {
+      "id": "449",
+      "name": "周口店北京人遗址",
+      "nameOriginalZh": "周口店北京人遗址",
+      "nameEn": "Peking Man Site at Zhoukoudian",
+      "summary": "周口店“北京人”遗址位于北京西南42公里处，遗址的科学考察工作仍在进行中。到目前为止，科学家已经发现了中国猿人属北京人的遗迹，他们大约生活在中更新世时代，同时发现的还有各种各样的生活物品，以及可以追溯到公元前18 000至11 000年的新人类的遗迹。周口店遗址不仅是有关远古时期亚洲大陆人类社会的一个罕见的历史证据，而且也阐明了人类进化的进程。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1987,
+      "secondaryDates": "1987",
+      "criteria": "(iii)",
+      "areaHectares": 480.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-449",
+          "ref": "449",
+          "name": "Peking Man Site at Zhoukoudian",
+          "nameOriginal": "Peking Man Site at Zhoukoudian",
+          "lng": 115.922702,
+          "lat": 39.689449,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/449/",
+      "aggregatePoint": {
+        "lon": 115.922702,
+        "lat": 39.689449
+      }
+    },
+    {
+      "id": "547",
+      "name": "黄山",
+      "nameOriginalZh": "黄山",
+      "nameEn": "Mount Huangshan",
+      "summary": "黄山被誉为“震旦国中第一奇山”。在中国历史上的鼎盛时期，通过文学和艺术的形式（例如16世纪中叶的“山”、“水”风格）受到广泛的赞誉。今天，黄山以其壮丽的景色——生长在花岗岩石上的奇松和浮现在云海中的怪石而著称，对于从四面八方来到这个风景胜地的游客、诗人、画家和摄影家而言，黄山具有永恒的魅力。",
+      "summaryLanguage": "zh",
+      "category": "Mixed",
+      "inscribedYear": 1990,
+      "secondaryDates": "1990",
+      "criteria": "(ii)(vii)(x)",
+      "areaHectares": 16060.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-547bis",
+          "ref": "547bis",
+          "name": "Mount Huangshan",
+          "nameOriginal": "Mount Huangshan",
+          "lng": 118.155083,
+          "lat": 30.145333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/547/",
+      "aggregatePoint": {
+        "lon": 118.155083,
+        "lat": 30.145333
+      }
+    },
+    {
+      "id": "637",
+      "name": "九寨沟风景名胜区",
+      "nameOriginalZh": "九寨沟风景名胜区",
+      "nameEn": "Jiuzhaigou Valley Scenic and Historic Interest Area",
+      "summary": "九寨沟位于四川省北部，连绵超过72 000公顷，曲折狭长的九寨沟山谷海拔4 800多米，因而形成了一系列多种森林生态系统。壮丽的景色因一系列狭长的圆锥状喀斯特地貌和壮观的瀑布而更加充满生趣。山谷中现存约140种鸟类，还有许多濒临灭绝的动植物物种，包括大熊猫和四川扭角羚。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 1992,
+      "secondaryDates": "1992",
+      "criteria": "(vii)",
+      "areaHectares": 72000.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-637",
+          "ref": "637",
+          "name": "Jiuzhaigou Valley Scenic and Historic Interest Area",
+          "nameOriginal": "Jiuzhaigou Valley Scenic and Historic Interest Area",
+          "lng": 103.91667,
+          "lat": 33.08333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/637/",
+      "aggregatePoint": {
+        "lon": 103.91667,
+        "lat": 33.08333
+      }
+    },
+    {
+      "id": "638",
+      "name": "黄龙风景名胜区",
+      "nameOriginalZh": "黄龙风景名胜区",
+      "nameEn": "Huanglong Scenic and Historic Interest Area",
+      "summary": "黄龙风景名胜区，位于四川省西北部，是由众多雪峰和中国最东边的冰川组成的山谷。除了高山景观，人们还可以在这里发现各种不同的森林生态系统，以及壮观的石灰岩构造、瀑布和温泉。这一地区还生存着许多濒临灭绝的动物，包括大熊猫和四川疣鼻金丝猴。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 1992,
+      "secondaryDates": "1992",
+      "criteria": "(vii)",
+      "areaHectares": 60000.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-638",
+          "ref": "638",
+          "name": "Huanglong Scenic and Historic Interest Area",
+          "nameOriginal": "Huanglong Scenic and Historic Interest Area",
+          "lng": 103.82222,
+          "lat": 32.75417,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/638/",
+      "aggregatePoint": {
+        "lon": 103.82222,
+        "lat": 32.75417
+      }
+    },
+    {
+      "id": "640",
+      "name": "武陵源风景名胜区",
+      "nameOriginalZh": "武陵源风景名胜区",
+      "nameEn": "Wulingyuan Scenic and Historic Interest Area",
+      "summary": "武陵源景色奇丽壮观，位于中国湖南省境内，连绵26 000多公顷，景区内最独特的景观是3 000余座尖细的砂岩柱和砂岩峰，大部分都200余米高。在峰峦之间，沟壑、峡谷纵横，溪流、池塘和瀑布随处可见，景区内还有40多个石洞和两座天然形成的巨大石桥。除了迷人的自然景观，该地区还因庇护着大量濒临灭绝的动植物物种而引人注目。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 1992,
+      "secondaryDates": "1992",
+      "criteria": "(vii)",
+      "areaHectares": 26400.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-640",
+          "ref": "640",
+          "name": "Wulingyuan Scenic and Historic Interest Area",
+          "nameOriginal": "Wulingyuan Scenic and Historic Interest Area",
+          "lng": 110.5,
+          "lat": 29.33333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/640/",
+      "aggregatePoint": {
+        "lon": 110.5,
+        "lat": 29.33333
+      }
+    },
+    {
+      "id": "703",
+      "name": "承德避暑山庄及其周围寺庙",
+      "nameOriginalZh": "承德避暑山庄及其周围寺庙",
+      "nameEn": "Mountain Resort and its Outlying Temples, Chengde",
+      "summary": "承德避暑山庄，是清王朝的夏季行宫，位于河北省境内，修建于公元1703年至1792年，是由众多的宫殿以及其他处理政务、举行仪式的建筑构成的一个庞大的建筑群。建筑风格各异的庙宇和皇家园林同周围的湖泊、牧场和森林巧妙地融为一体。避暑山庄不仅具有极高的美学研究价值，而且还保留着中国封建社会发展末期的罕见历史遗迹。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1994,
+      "secondaryDates": "1994",
+      "criteria": "(ii)(iv)",
+      "areaHectares": 611.2,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-703",
+          "ref": "703",
+          "name": "Mountain Resort and its Outlying Temples, Chengde",
+          "nameOriginal": "Mountain Resort and its Outlying Temples, Chengde",
+          "lng": 117.93833,
+          "lat": 40.98694,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/703/",
+      "aggregatePoint": {
+        "lon": 117.93833,
+        "lat": 40.98694
+      }
+    },
+    {
+      "id": "704",
+      "name": "曲阜孔庙、孔林和孔府",
+      "nameOriginalZh": "曲阜孔庙、孔林和孔府",
+      "nameEn": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu",
+      "summary": "孔子是公元前6至5世纪最伟大的哲学家、政治家和教育家。孔子的庙宇、墓地和府邸位于山东省的曲阜。孔庙是公元前478年为纪念孔子而兴建的，千百年来屡毁屡建，到今天已经发展成超过100座殿堂的建筑群。孔林里不仅容纳了孔子的坟墓，而且他的后裔中，有超过10万人也葬在这里。当初小小的孔宅如今已经扩建成一个庞大显赫的府邸，整个宅院包括了152座殿堂。曲阜的古建筑群之所以具有独特的艺术和历史特色，应归功于2000多年来中国历代帝王对孔子的大力推崇。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1994,
+      "secondaryDates": "1994",
+      "criteria": "(i)(iv)",
+      "areaHectares": 183.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-704",
+          "ref": "704",
+          "name": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu",
+          "nameOriginal": "Temple and Cemetery of Confucius and the Kong Family Mansion in Qufu",
+          "lng": 116.994561,
+          "lat": 35.613215,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/704/",
+      "aggregatePoint": {
+        "lon": 116.994561,
+        "lat": 35.613215
+      }
+    },
+    {
+      "id": "705",
+      "name": "武当山古建筑群",
+      "nameOriginalZh": "武当山古建筑群",
+      "nameEn": "Ancient Building Complex in the Wudang Mountains",
+      "summary": "这里的宫殿和庙宇构成了这一组世俗和宗教建筑的核心，集中体现了中国元、明、清三代的建筑和艺术成就。古建筑群坐落在沟壑纵横、风景如画的湖北省武当山麓，在明代期间（14至17世纪）逐渐形成规模，其中的道教建筑可以追溯到公元7世纪，这些建筑代表了近千年的中国艺术和建筑的最高水平。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1994,
+      "secondaryDates": "1994",
+      "criteria": "(i)(ii)",
+      "areaHectares": 69.27,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 45,
+      "components": [
+        {
+          "id": "whc-705-015",
+          "ref": "705-015",
+          "name": "Yuxu Rock",
+          "nameOriginal": "Yuxu Rock",
+          "lng": 111.045277778,
+          "lat": 32.4308333334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-030",
+          "ref": "705-030",
+          "name": "Up temple",
+          "nameOriginal": "Up temple",
+          "lng": 111.020277778,
+          "lat": 32.3936111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-007",
+          "ref": "705-007",
+          "name": "Yuxu Palace",
+          "nameOriginal": "Yuxu Palace",
+          "lng": 111.0775,
+          "lat": 32.5072222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-013",
+          "ref": "705-013",
+          "name": "Laojun Cave",
+          "nameOriginal": "Laojun Cave",
+          "lng": 111.0675,
+          "lat": 32.4466666666,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-019",
+          "ref": "705-019",
+          "name": "Prince Rock",
+          "nameOriginal": "Prince Rock",
+          "lng": 111.020277778,
+          "lat": 32.4275,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-028",
+          "ref": "705-028",
+          "name": "Down temple",
+          "nameOriginal": "Down temple",
+          "lng": 111.028055556,
+          "lat": 32.3991666666,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-040",
+          "ref": "705-040",
+          "name": "Lingxu Rock",
+          "nameOriginal": "Lingxu Rock",
+          "lng": 110.996111111,
+          "lat": 32.4511111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-001",
+          "ref": "705-001",
+          "name": "Xuanyue Gate",
+          "nameOriginal": "Xuanyue Gate",
+          "lng": 111.128333333,
+          "lat": 32.5016666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-033",
+          "ref": "705-033",
+          "name": "Taihe Palace",
+          "nameOriginal": "Taihe Palace",
+          "lng": 111.003888889,
+          "lat": 32.4002777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-036",
+          "ref": "705-036",
+          "name": "Up Courtyard",
+          "nameOriginal": "Up Courtyard",
+          "lng": 111.009722222,
+          "lat": 32.4352777777,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-042",
+          "ref": "705-042",
+          "name": "Huayang Rock",
+          "nameOriginal": "Huayang Rock",
+          "lng": 111.004166667,
+          "lat": 32.4555555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-043",
+          "ref": "705-043",
+          "name": "Yinxian Rock",
+          "nameOriginal": "Yinxian Rock",
+          "lng": 111.003888889,
+          "lat": 32.4641666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-003",
+          "ref": "705-003",
+          "name": "Yuzhen Palace",
+          "nameOriginal": "Yuzhen Palace",
+          "lng": 111.118333333,
+          "lat": 32.5058333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-005",
+          "ref": "705-005",
+          "name": "Yuanhe Temple",
+          "nameOriginal": "Yuanhe Temple",
+          "lng": 111.106388889,
+          "lat": 32.5016666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-012",
+          "ref": "705-012",
+          "name": "Laojun Temple",
+          "nameOriginal": "Laojun Temple",
+          "lng": 111.068611111,
+          "lat": 32.4558333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-016",
+          "ref": "705-016",
+          "name": "Fuzhen Temple",
+          "nameOriginal": "Fuzhen Temple",
+          "lng": 111.058333333,
+          "lat": 32.445,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-020",
+          "ref": "705-020",
+          "name": "Zixiao Palace",
+          "nameOriginal": "Zixiao Palace",
+          "lng": 111.022777778,
+          "lat": 32.4266666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-022",
+          "ref": "705-022",
+          "name": "Nanyan Palace",
+          "nameOriginal": "Nanyan Palace",
+          "lng": 111.011666667,
+          "lat": 32.4227777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-025",
+          "ref": "705-025",
+          "name": "Feisheng Rock",
+          "nameOriginal": "Feisheng Rock",
+          "lng": 111.008611111,
+          "lat": 32.4219444445,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-029",
+          "ref": "705-029",
+          "name": "Middle temple",
+          "nameOriginal": "Middle temple",
+          "lng": 111.021388889,
+          "lat": 32.3952777777,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-039",
+          "ref": "705-039",
+          "name": "Lingying Rock",
+          "nameOriginal": "Lingying Rock",
+          "lng": 110.989444444,
+          "lat": 32.4591666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-041",
+          "ref": "705-041",
+          "name": "Wulong Palace",
+          "nameOriginal": "Wulong Palace",
+          "lng": 111.001111111,
+          "lat": 32.4547222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-045",
+          "ref": "705-045",
+          "name": "Renwei Temple",
+          "nameOriginal": "Renwei Temple",
+          "lng": 111.012777778,
+          "lat": 32.4758333334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-006",
+          "ref": "705-006",
+          "name": "Taishan Temple",
+          "nameOriginal": "Taishan Temple",
+          "lng": 111.08,
+          "lat": 32.5108333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-008",
+          "ref": "705-008",
+          "name": "Huilong Temple",
+          "nameOriginal": "Huilong Temple",
+          "lng": 111.090277778,
+          "lat": 32.4916666666,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-009",
+          "ref": "705-009",
+          "name": "Huixin Convent",
+          "nameOriginal": "Huixin Convent",
+          "lng": 111.080833333,
+          "lat": 32.4769444445,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-023",
+          "ref": "705-023",
+          "name": "Langmei Temple",
+          "nameOriginal": "Langmei Temple",
+          "lng": 111.012777778,
+          "lat": 32.4188888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-026",
+          "ref": "705-026",
+          "name": "Huanglong Cave",
+          "nameOriginal": "Huanglong Cave",
+          "lng": 111.008333333,
+          "lat": 32.4080555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-032",
+          "ref": "705-032",
+          "name": "Qingwei Palace",
+          "nameOriginal": "Qingwei Palace",
+          "lng": 110.992777778,
+          "lat": 32.3988888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-038",
+          "ref": "705-038",
+          "name": "Down Courtyard",
+          "nameOriginal": "Down Courtyard",
+          "lng": 111.009722222,
+          "lat": 32.4377777777,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-002",
+          "ref": "705-002",
+          "name": "Chongxu Convent",
+          "nameOriginal": "Chongxu Convent",
+          "lng": 111.129166667,
+          "lat": 32.5061111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-004",
+          "ref": "705-004",
+          "name": "Xiangfu Convent",
+          "nameOriginal": "Xiangfu Convent",
+          "lng": 111.120277778,
+          "lat": 32.5044444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-011",
+          "ref": "705-011",
+          "name": "God Guan Temple",
+          "nameOriginal": "God Guan Temple",
+          "lng": 111.074166667,
+          "lat": 32.4661111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-024",
+          "ref": "705-024",
+          "name": "Taishang Temple",
+          "nameOriginal": "Taishang Temple",
+          "lng": 111.015277778,
+          "lat": 32.4252777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-027",
+          "ref": "705-027",
+          "name": "Chaotian Palace",
+          "nameOriginal": "Chaotian Palace",
+          "lng": 111.008888889,
+          "lat": 32.4061111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-044",
+          "ref": "705-044",
+          "name": "Jiangjun Temple",
+          "nameOriginal": "Jiangjun Temple",
+          "lng": 111.006388889,
+          "lat": 32.4636111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-037",
+          "ref": "705-037",
+          "name": "Middle Courtyard",
+          "nameOriginal": "Middle Courtyard",
+          "lng": 111.009166667,
+          "lat": 32.4369444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-031",
+          "ref": "705-031",
+          "name": "Great Tower Manor",
+          "nameOriginal": "Great Tower Manor",
+          "lng": 110.995555556,
+          "lat": 32.3936111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-034",
+          "ref": "705-034",
+          "name": "The first sky Gate",
+          "nameOriginal": "The first sky Gate",
+          "lng": 111.005555556,
+          "lat": 32.405,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-010",
+          "ref": "705-010",
+          "name": "Needle Grinding Well",
+          "nameOriginal": "Needle Grinding Well",
+          "lng": 111.076111111,
+          "lat": 32.4708333334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-014",
+          "ref": "705-014",
+          "name": "The Eight God Temple",
+          "nameOriginal": "The Eight God Temple",
+          "lng": 111.063055556,
+          "lat": 32.4375,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-018",
+          "ref": "705-018",
+          "name": "The God of Wealth Temple",
+          "nameOriginal": "The God of Wealth Temple",
+          "lng": 111.040833333,
+          "lat": 32.4352777777,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-021",
+          "ref": "705-021",
+          "name": "Cave of the God of Thunder",
+          "nameOriginal": "Cave of the God of Thunder",
+          "lng": 111.015833333,
+          "lat": 32.425,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-035",
+          "ref": "705-035",
+          "name": "The Second and Third Sky Gate",
+          "nameOriginal": "The Second and Third Sky Gate",
+          "lng": 111.0025,
+          "lat": 32.4022222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-705-017",
+          "ref": "705-017",
+          "name": "Longquan Temple / Jianhe Bridge",
+          "nameOriginal": "Longquan Temple / Jianhe Bridge",
+          "lng": 111.051666667,
+          "lat": 32.4386111111,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/705/",
+      "aggregatePoint": {
+        "lon": 111.03808024697776,
+        "lat": 32.44527777777333
+      }
+    },
+    {
+      "id": "707",
+      "name": "拉萨布达拉宫历史建筑群",
+      "nameOriginalZh": "拉萨布达拉宫历史建筑群",
+      "nameEn": "Historic Ensemble of the Potala Palace, Lhasa",
+      "summary": "布达拉宫自公元7世纪起就成为达赖喇嘛的冬宫，象征着藏传佛教及其在历代行政统治中的中心作用。布达拉宫，坐落在拉萨河谷中心海拔3700米的红色山峰之上，由白宫和红宫及其附属建筑组成。大昭寺也建造于公元7世纪，是一组极具特色的佛教建筑群。建造于公元18世纪罗布林卡，曾经作为达赖喇嘛的夏宫，也是西藏艺术的杰作。这三处遗址的建筑精美绝伦，设计新颖独特，加上丰富多样的装饰以及与自然美景的和谐统一，更增添了其在历史和宗教上的重要价值。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1994,
+      "secondaryDates": "1994, 2000, 2001",
+      "criteria": "(i)(iv)",
+      "areaHectares": 60.5,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 3,
+      "components": [
+        {
+          "id": "whc-707-003",
+          "ref": "707-003",
+          "name": "Norbulingka",
+          "nameOriginal": "Norbulingka",
+          "lng": 91.09312,
+          "lat": 29.651529,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-707-001",
+          "ref": "707-001",
+          "name": "Potala Palace",
+          "nameOriginal": "Potala Palace",
+          "lng": 91.118418,
+          "lat": 29.655485,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-707-002",
+          "ref": "707-002",
+          "name": "Jokhang Temple Monastery",
+          "nameOriginal": "Jokhang Temple Monastery",
+          "lng": 91.133788,
+          "lat": 29.650248,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/707/",
+      "aggregatePoint": {
+        "lon": 91.11510866666667,
+        "lat": 29.652420666666668
+      }
+    },
+    {
+      "id": "778",
+      "name": "庐山国家公园",
+      "nameOriginalZh": "庐山国家公园",
+      "nameEn": "Lushan National Park",
+      "summary": "江西庐山是中华文明的发祥地之一。这里的佛教和道教庙观，以及儒学的里程碑建筑（最杰出的大师曾在此授课），完全融汇在美不胜收的自然景观之中，赋予无数艺术家以灵感，而这些艺术家开创了中国文化中对于自然的审美方式。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1996,
+      "secondaryDates": "1996",
+      "criteria": "(ii)(iii)(iv)",
+      "areaHectares": 30200.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-778",
+          "ref": "778",
+          "name": "Lushan National Park",
+          "nameOriginal": "Lushan National Park",
+          "lng": 115.8666667,
+          "lat": 29.43333333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/778/",
+      "aggregatePoint": {
+        "lon": 115.8666667,
+        "lat": 29.43333333
+      }
+    },
+    {
+      "id": "779",
+      "name": "峨眉山—乐山大佛",
+      "nameOriginalZh": "峨眉山—乐山大佛",
+      "nameEn": "Mount Emei Scenic Area, including Leshan Giant Buddha Scenic Area",
+      "summary": "公元1世纪，在四川省峨嵋山景色秀丽的山巅上，落成了中国第一座佛教寺院。随着四周其他寺庙的建立，该地成为佛教的主要圣地之一。许多世纪以来，文化财富大量积淀，最著名的要属乐山大佛，它是8世纪时人们在一座山岩上雕凿出来的，俯瞰着三江交汇之所。佛像身高71米，堪称世界之最。峨嵋山还以其物种繁多、种类丰富的植物而闻名天下，从亚热带植物到亚高山针叶林可谓应有尽有，有些树木树龄已逾千年。",
+      "summaryLanguage": "zh",
+      "category": "Mixed",
+      "inscribedYear": 1996,
+      "secondaryDates": "1996",
+      "criteria": "(iv)(x)",
+      "areaHectares": 15400.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-779-001",
+          "ref": "779-001",
+          "name": "Mount Emei Scenic Area",
+          "nameOriginal": "Mount Emei Scenic Area",
+          "lng": 103.348558,
+          "lat": 29.546104,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-779-002",
+          "ref": "779-002",
+          "name": "Leshan Giant Buddha Scenic Area",
+          "nameOriginal": "Leshan Giant Buddha Scenic Area",
+          "lng": 103.7733333333,
+          "lat": 29.5447222222,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/779/",
+      "aggregatePoint": {
+        "lon": 103.56094566665,
+        "lat": 29.5454131111
+      }
+    },
+    {
+      "id": "811",
+      "name": "丽江古城",
+      "nameOriginalZh": "丽江古城",
+      "nameEn": "Old Town of Lijiang",
+      "summary": "古城丽江，把经济和战略重地与崎岖的地势巧妙地融合在一起，真实、完美地保存和再现了古朴的风貌。古城的建筑历经数个世纪的洗礼，融汇了各个民族的文化特色而声名远扬。丽江还拥有古老的供水系统，这一系统纵横交错、精巧独特，至今仍在有效地发挥着作用。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1997,
+      "secondaryDates": "1997",
+      "criteria": "(ii)(iv)(v)",
+      "areaHectares": 136.5,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 4,
+      "components": [
+        {
+          "id": "whc-811-004",
+          "ref": "811-004",
+          "name": "Shuhe Town",
+          "nameOriginal": "Shuhe Town",
+          "lng": 100.202777778,
+          "lat": 26.925,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-811-001",
+          "ref": "811-001",
+          "name": "Dayan Old Town",
+          "nameOriginal": "Dayan Old Town",
+          "lng": 100.233333333,
+          "lat": 26.875,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-811-003",
+          "ref": "811-003",
+          "name": "Baisha Village",
+          "nameOriginal": "Baisha Village",
+          "lng": 100.2138888889,
+          "lat": 26.9555555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-811-002",
+          "ref": "811-002",
+          "name": "Heilongtan Pool",
+          "nameOriginal": "Heilongtan Pool",
+          "lng": 100.233333333,
+          "lat": 26.8888888889,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/811/",
+      "aggregatePoint": {
+        "lon": 100.220833333225,
+        "lat": 26.911111111125
+      }
+    },
+    {
+      "id": "812",
+      "name": "平遥古城",
+      "nameOriginalZh": "平遥古城",
+      "nameEn": "Ancient City of Ping Yao",
+      "summary": "平遥古城建于14世纪，是现今保存完整的汉民族城市的杰出范例。其城镇布局集中反映了五个多世纪以来，中国的建筑风格和城市规划的发展。特别值得一提的是，这里与银行业有关的建筑格外雄伟，因为19至20世纪初期平遥是整个中国金融业的中心。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1997,
+      "secondaryDates": "1997",
+      "criteria": "(ii)(iii)(iv)",
+      "areaHectares": 245.62,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 3,
+      "components": [
+        {
+          "id": "whc-812-002",
+          "ref": "812-002",
+          "name": "Zhen Guo Temple",
+          "nameOriginal": "Zhen Guo Temple",
+          "lng": 112.278907,
+          "lat": 37.286204,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-812-003",
+          "ref": "812-003",
+          "name": "Shuang Lin Temple",
+          "nameOriginal": "Shuang Lin Temple",
+          "lng": 112.131745,
+          "lat": 37.170739,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-812-001",
+          "ref": "812-001",
+          "name": "Ancient City of Ping Yao",
+          "nameOriginal": "Ancient City of Ping Yao",
+          "lng": 112.1790555556,
+          "lat": 37.2036944444,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/812/",
+      "aggregatePoint": {
+        "lon": 112.1965691852,
+        "lat": 37.22021248146667
+      }
+    },
+    {
+      "id": "813",
+      "name": "苏州古典园林",
+      "nameOriginalZh": "苏州古典园林",
+      "nameEn": "Classical Gardens of Suzhou",
+      "summary": "没有任何地方比历史名城苏州的九大园林更能体现中国古典园林设计“咫尺之内再造乾坤”的理想。苏州园林被公认是实现这一设计思想的杰作。这些建造于11至19世纪的园林，以其精雕细琢的设计，折射出中国文化取法自然而又超越自然的深邃意境。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1997,
+      "secondaryDates": "1997, 2000",
+      "criteria": "(i)(ii)(iii)(iv)(v)",
+      "areaHectares": 11.922,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 9,
+      "components": [
+        {
+          "id": "whc-813-002",
+          "ref": "813-002",
+          "name": "The Lingering Garden",
+          "nameOriginal": "The Lingering Garden",
+          "lng": 120.592643,
+          "lat": 31.315611,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-813-008",
+          "ref": "813-008",
+          "name": "The Couple's Retreat",
+          "nameOriginal": "The Couple's Retreat",
+          "lng": 120.638619,
+          "lat": 31.316201,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-813-005",
+          "ref": "813-005",
+          "name": "The Canglang Pavilion",
+          "nameOriginal": "The Canglang Pavilion",
+          "lng": 120.62527,
+          "lat": 31.294819,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-813-006",
+          "ref": "813-006",
+          "name": "The Lion Forest Garden",
+          "nameOriginal": "The Lion Forest Garden",
+          "lng": 120.628942,
+          "lat": 31.321086,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-813-003",
+          "ref": "813-003",
+          "name": "The Master-of-Nets Garden",
+          "nameOriginal": "The Master-of-Nets Garden",
+          "lng": 120.634005,
+          "lat": 31.297961,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-813-007",
+          "ref": "813-007",
+          "name": "The Garden of Cultivation",
+          "nameOriginal": "The Garden of Cultivation",
+          "lng": 120.609385,
+          "lat": 31.313034,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-813-009",
+          "ref": "813-009",
+          "name": "The Retreat & Reflection Garden",
+          "nameOriginal": "The Retreat & Reflection Garden",
+          "lng": 120.720422,
+          "lat": 31.157884,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-813-001",
+          "ref": "813-001",
+          "name": "The Humble Administrator's Garden",
+          "nameOriginal": "The Humble Administrator's Garden",
+          "lng": 120.629061,
+          "lat": 31.324367,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-813-004",
+          "ref": "813-004",
+          "name": "The Mountain Villa with Embracing Beauty",
+          "nameOriginal": "The Mountain Villa with Embracing Beauty",
+          "lng": 120.613403,
+          "lat": 31.310538,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/813/",
+      "aggregatePoint": {
+        "lon": 120.63241666666666,
+        "lat": 31.294611222222223
+      }
+    },
+    {
+      "id": "880",
+      "name": "北京皇家园林-颐和园",
+      "nameOriginalZh": "北京皇家园林-颐和园",
+      "nameEn": "Summer Palace, an Imperial Garden in Beijing",
+      "summary": "北京颐和园，始建于1750年，1860年在战火中严重损毁，1886年在原址上重新进行了修缮。其亭台、长廊、殿堂、庙宇和小桥等人工景观与自然山峦和开阔的湖面相互和谐地融为一体，具有极高的审美价值，堪称中国风景园林设计中的杰作。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1998,
+      "secondaryDates": "1998",
+      "criteria": "(i)(ii)(iii)",
+      "areaHectares": 297.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-880",
+          "ref": "880",
+          "name": "Summer Palace, an Imperial Garden in Beijing",
+          "nameOriginal": "Summer Palace, an Imperial Garden in Beijing",
+          "lng": 116.268027778,
+          "lat": 39.9969444444,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/880/",
+      "aggregatePoint": {
+        "lon": 116.268027778,
+        "lat": 39.9969444444
+      }
+    },
+    {
+      "id": "881",
+      "name": "北京皇家祭坛—天坛",
+      "nameOriginalZh": "北京皇家祭坛—天坛",
+      "nameEn": "Temple of Heaven: an Imperial Sacrificial Altar in Beijing",
+      "summary": "天坛，建于15世纪上半叶，座落在皇家园林当中，四周古松环抱，是保存完好的坛庙建筑群。无论在整体布局还是单一建筑上，都反映出天地之间（即人神之间）的关系，而这一关系在中国古代宇宙观中占据着核心位置。同时，这些建筑还体现出帝王在这一关系中所起的独特作用。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1998,
+      "secondaryDates": "1998",
+      "criteria": "(i)(ii)(iii)",
+      "areaHectares": 215.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-881",
+          "ref": "881",
+          "name": "Temple of Heaven: an Imperial Sacrificial Altar in Beijing",
+          "nameOriginal": "Temple of Heaven: an Imperial Sacrificial Altar in Beijing",
+          "lng": 116.406666667,
+          "lat": 39.8821666667,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/881/",
+      "aggregatePoint": {
+        "lon": 116.406666667,
+        "lat": 39.8821666667
+      }
+    },
+    {
+      "id": "911",
+      "name": "武夷山",
+      "nameOriginalZh": "武夷山",
+      "nameEn": "Mount Wuyi",
+      "summary": "武夷山脉是中国东南部最负盛名的生物多样性保护区，也是大量古代孑遗植物的避难所，其中许多生物为中国所特有。九曲溪两岸峡谷秀美，寺院庙宇众多，但其中也有不少早已成为废墟。该地区为唐宋理学的发展和传播提供了良好的地理环境，自11世纪以来，理教对东亚地区文化产生了相当深刻的影响。公元1世纪时，汉朝统治者在程村附近建立了一处较大的行政首府，厚重坚实的围墙环绕四周，极具考古价值。",
+      "summaryLanguage": "zh",
+      "category": "Mixed",
+      "inscribedYear": 1999,
+      "secondaryDates": "1999",
+      "criteria": "(iii)(vii)(x)",
+      "areaHectares": 107044.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-911bis-001",
+          "ref": "911bis-001",
+          "name": "Mount Wuyi (Part 1)",
+          "nameOriginal": "Mount Wuyi (Part 1)",
+          "lng": 117.725277778,
+          "lat": 27.7263888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-911bis-002",
+          "ref": "911bis-002",
+          "name": "Mount Wuyi (Part 2)",
+          "nameOriginal": "Mount Wuyi (Part 2)",
+          "lng": 118.043055556,
+          "lat": 27.5544444444,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/911/",
+      "aggregatePoint": {
+        "lon": 117.884166667,
+        "lat": 27.64041666665
+      }
+    },
+    {
+      "id": "912",
+      "name": "大足石刻",
+      "nameOriginalZh": "大足石刻",
+      "nameEn": "Dazu Rock Carvings",
+      "summary": "大足地区的险峻山崖上保存着绝无仅有的系列石刻，时间跨度从公元9世纪到13世纪。这些石刻以其极高的艺术品质、丰富多变的题材而闻名遐迩，从世俗到宗教，鲜明地反映了中国这一时期的日常社会生活，充分证明了这一时期佛教、道教和儒家思想和谐相处局面。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 1999,
+      "secondaryDates": "1999",
+      "criteria": "(i)(ii)(iii)",
+      "areaHectares": 20.41,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 5,
+      "components": [
+        {
+          "id": "whc-912-00",
+          "ref": "912-00",
+          "name": "Beishan Cliffside Carvings",
+          "nameOriginal": "Beishan Cliffside Carvings",
+          "lng": 105.7,
+          "lat": 29.7,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-912-002",
+          "ref": "912-002",
+          "name": "Nanshan Cliffside Carvings",
+          "nameOriginal": "Nanshan Cliffside Carvings",
+          "lng": 105.7,
+          "lat": 29.6833333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-912-004",
+          "ref": "912-004",
+          "name": "Shimenshan Cliffside Carvings",
+          "nameOriginal": "Shimenshan Cliffside Carvings",
+          "lng": 105.85,
+          "lat": 29.65,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-912-001",
+          "ref": "912-001",
+          "name": "Baodingshan Cliffside Carvings",
+          "nameOriginal": "Baodingshan Cliffside Carvings",
+          "lng": 105.7833333333,
+          "lat": 29.75,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-912-003",
+          "ref": "912-003",
+          "name": "Shizhuanshan Cliffside Carvings",
+          "nameOriginal": "Shizhuanshan Cliffside Carvings",
+          "lng": 105.5666666667,
+          "lat": 29.5833333333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/912/",
+      "aggregatePoint": {
+        "lon": 105.72,
+        "lat": 29.67333333332
+      }
+    },
+    {
+      "id": "1001",
+      "name": "青城山—都江堰",
+      "nameOriginalZh": "青城山—都江堰",
+      "nameEn": "Mount Qingcheng and the Dujiangyan Irrigation System",
+      "summary": "都江堰灌溉系统始建于公元前3世纪，至今仍控制着岷江的水流，灌溉着成都平原肥沃的农田。青城山是中国道教的发源地，因许多古庙著称。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2000,
+      "secondaryDates": "2000",
+      "criteria": "(ii)(iv)",
+      "areaHectares": 0.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1001",
+          "ref": "1001",
+          "name": "Mount Qingcheng and the Dujiangyan Irrigation System",
+          "nameOriginal": "Mount Qingcheng and the Dujiangyan Irrigation System",
+          "lng": 103.60528,
+          "lat": 31.00167,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1001/",
+      "aggregatePoint": {
+        "lon": 103.60528,
+        "lat": 31.00167
+      }
+    },
+    {
+      "id": "1002",
+      "name": "皖南古村落－西递、宏村（2000年）",
+      "nameOriginalZh": "皖南古村落－西递、宏村（2000年）",
+      "nameEn": "Ancient Villages in Southern Anhui – Xidi and Hongcun",
+      "summary": "西递、宏村这两个传统的古村落在很大程度上仍然保持着在上个世纪已经消失或改变了的乡村的面貌。其街道规划、古建筑和装饰，以及供水系统完备的民居都是非常独特的文化遗存。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2000,
+      "secondaryDates": "2000",
+      "criteria": "(iii)(iv)(v)",
+      "areaHectares": 52.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-1002-001",
+          "ref": "1002-001",
+          "name": "Xidi",
+          "nameOriginal": "Xidi",
+          "lng": 117.9875,
+          "lat": 29.9044444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1002-002",
+          "ref": "1002-002",
+          "name": "Hongcun",
+          "nameOriginal": "Hongcun",
+          "lng": 117.98408,
+          "lat": 30.004863,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1002/",
+      "aggregatePoint": {
+        "lon": 117.98579000000001,
+        "lat": 29.9546537222
+      }
+    },
+    {
+      "id": "1003",
+      "name": "龙门石窟",
+      "nameOriginalZh": "龙门石窟",
+      "nameEn": "Longmen Grottoes",
+      "summary": "龙门地区的石窟和佛龛包含北魏晚期至唐代（公元316至907年）期间最具规模和最为优秀的中国艺术藏品。这些艺术作品全部反映佛教宗教题材，代表了中国石刻艺术的最高峰。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2000,
+      "secondaryDates": "2000",
+      "criteria": "(i)(ii)(iii)",
+      "areaHectares": 331.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1003",
+          "ref": "1003",
+          "name": "Longmen Grottoes",
+          "nameOriginal": "Longmen Grottoes",
+          "lng": 112.4666667,
+          "lat": 34.46666667,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1003/",
+      "aggregatePoint": {
+        "lon": 112.4666667,
+        "lat": 34.46666667
+      }
+    },
+    {
+      "id": "1004",
+      "name": "明清皇家陵寝",
+      "nameOriginalZh": "明清皇家陵寝",
+      "nameEn": "Imperial Tombs of the Ming and Qing Dynasties",
+      "summary": "位于辽宁省的清朝盛京三陵建于17世纪，是继2000年和2003年列入《世界遗产名录》的明朝寝陵之后的三座清朝皇家寝陵，分别为永陵、福陵和昭陵，是开创满清皇室基业的皇帝及其祖先的陵墓。寝陵遵照中国传统的占卜和风水理论而建，饰以大量以龙为主题的石雕、雕刻和瓦片，展示了清朝墓葬建筑的发展。盛京三陵及其众多建筑将以前朝代的传统和满族文化的新特征融为一体。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2000,
+      "secondaryDates": "2000, 2003, 2004",
+      "criteria": "(i)(ii)(iii)(iv)",
+      "areaHectares": 3434.9399,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 14,
+      "components": [
+        {
+          "id": "whc-1004-005",
+          "ref": "1004-005",
+          "name": "Xiaoling Tomb including area from Treasure Mound to Shenlieshan Stele, including Plum Blossom Hill, and Big Golden Gate",
+          "nameOriginal": "Xiaoling Tomb including area from Treasure Mound to Shenlieshan Stele, including Plum Blossom Hill, and Big Golden Gate",
+          "lng": 118.8519444444,
+          "lat": 32.0583333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-004",
+          "ref": "1004-004",
+          "name": "Ming Tombs",
+          "nameOriginal": "Ming Tombs",
+          "lng": 116.2446111111,
+          "lat": 40.2695555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-001",
+          "ref": "1004-001",
+          "name": "Xianling Tomb",
+          "nameOriginal": "Xianling Tomb",
+          "lng": 112.65,
+          "lat": 31.0166666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-010",
+          "ref": "1004-010",
+          "name": "Tomb of Xu Da",
+          "nameOriginal": "Tomb of Xu Da",
+          "lng": 118.835,
+          "lat": 32.075,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-009",
+          "ref": "1004-009",
+          "name": "Tomb of Wu Zhen",
+          "nameOriginal": "Tomb of Wu Zhen",
+          "lng": 118.8325,
+          "lat": 32.0680555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-008",
+          "ref": "1004-008",
+          "name": "Tomb of Wu Liang",
+          "nameOriginal": "Tomb of Wu Liang",
+          "lng": 118.8308333333,
+          "lat": 32.0666666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-007",
+          "ref": "1004-007",
+          "name": "Tomb of Qiu Cheng",
+          "nameOriginal": "Tomb of Qiu Cheng",
+          "lng": 118.8330555556,
+          "lat": 32.0641666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-002",
+          "ref": "1004-002",
+          "name": "Eastern Qing Tombs",
+          "nameOriginal": "Eastern Qing Tombs",
+          "lng": 117.639529626,
+          "lat": 40.1859108986,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-003",
+          "ref": "1004-003",
+          "name": "Western Qing Tombs",
+          "nameOriginal": "Western Qing Tombs",
+          "lng": 115.2166666667,
+          "lat": 39.3333333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-011",
+          "ref": "1004-011",
+          "name": "Tomb of Li Wenzhong",
+          "nameOriginal": "Tomb of Li Wenzhong",
+          "lng": 118.8397222222,
+          "lat": 32.0797222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-006",
+          "ref": "1004-006",
+          "name": "Tomb of Chang Yuchun",
+          "nameOriginal": "Tomb of Chang Yuchun",
+          "lng": 118.8316666667,
+          "lat": 32.0622222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-013",
+          "ref": "1004-013",
+          "name": "Fuling Tomb of the Qing Dynasty",
+          "nameOriginal": "Fuling Tomb of the Qing Dynasty",
+          "lng": 123.5802777778,
+          "lat": 41.8261111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-012",
+          "ref": "1004-012",
+          "name": "Yongling Tomb of the Qing Dynasty",
+          "nameOriginal": "Yongling Tomb of the Qing Dynasty",
+          "lng": 124.8216666667,
+          "lat": 41.3436111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1004-014",
+          "ref": "1004-014",
+          "name": "Zhaoling Tomb of the Qing Dynasty",
+          "nameOriginal": "Zhaoling Tomb of the Qing Dynasty",
+          "lng": 123.4177777778,
+          "lat": 41.8413888889,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1004/",
+      "aggregatePoint": {
+        "lon": 118.95894656059285,
+        "lat": 35.735053159428574
+      }
+    },
+    {
+      "id": "1039",
+      "name": "云冈石窟",
+      "nameOriginalZh": "云岗石窟",
+      "nameEn": "Yungang Grottoes",
+      "summary": "云岗石窟，位于山西省大同市，现存洞窟252座、石像51 000尊，代表了5世纪至6世纪时期中国高超的佛教艺术成就。“昙曜五窟”整体布局严整，风格和谐统一，是中国佛教艺术发展史的第一个巅峰。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2001,
+      "secondaryDates": "2001",
+      "criteria": "(i)(ii)(iii)(iv)",
+      "areaHectares": 348.75,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1039",
+          "ref": "1039",
+          "name": "Yungang Grottoes",
+          "nameOriginal": "Yungang Grottoes",
+          "lng": 113.12222,
+          "lat": 40.10972,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1039/",
+      "aggregatePoint": {
+        "lon": 113.12222,
+        "lat": 40.10972
+      }
+    },
+    {
+      "id": "1083",
+      "name": "云南三江并流保护区",
+      "nameOriginalZh": "云南三江并流保护区",
+      "nameEn": "Three Parallel Rivers of Yunnan Protected Areas",
+      "summary": "三江并流国家公园，位于云南省西北部山脉地区，涵盖范围达170万公顷， 境内包含8处地理集群保护地。 亚洲三条主要大河的上游：长江上游（金沙江）， 澜沧江（湄公河上游）及怒江（萨尔温江上游）在这一境内由北至南，穿越3000米深陡峭的峡谷和高达6000米的高山，并行奔流数百公里而不相交。它是中国乃至全世界生物多样性最丰富的地区之一。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 2003,
+      "secondaryDates": "2003",
+      "criteria": "(vii)(viii)(ix)(x)",
+      "areaHectares": null,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1083bis",
+          "ref": "1083bis",
+          "name": "Three Parallel Rivers of Yunnan Protected Areas",
+          "nameOriginal": "Three Parallel Rivers of Yunnan Protected Areas",
+          "lng": 98.40638889,
+          "lat": 27.895,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1083/",
+      "aggregatePoint": {
+        "lon": 98.40638889,
+        "lat": 27.895
+      }
+    },
+    {
+      "id": "1135",
+      "name": "高句丽王城、王陵及贵族墓葬",
+      "nameOriginalZh": "高句丽王城、王陵及贵族墓葬",
+      "nameEn": "Capital Cities and Tombs of the Ancient Koguryo Kingdom",
+      "summary": "此遗址包括3座王城和40座墓葬的考古遗迹：五女山城、国内城、丸都山城，14座王陵及26座贵族墓葬。这些都属于高句丽文化，从公元前37年到公元668年，高句丽王朝一直统治中国北部地区和朝鲜半岛的北部，这里的文化因此而得名。五女山城是唯一部分挖掘的王城。国内城位于今天的集安市内，在高句丽迁都平壤之后，与其他王城相互依附共为都城。丸都山城是高句丽王朝的都城之一，城内有许多遗迹，其中包括一座雄伟的宫殿和37座墓葬。一些墓葬的顶部设计精巧，无需支柱就可支撑宽敞的墓室，还能承载置于其上的石冢或土冢。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2004,
+      "secondaryDates": "2004",
+      "criteria": "(i)(ii)(iii)(iv)(v)",
+      "areaHectares": 4164.8599,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 5,
+      "components": [
+        {
+          "id": "whc-1135-002",
+          "ref": "1135-002",
+          "name": "Guonei City",
+          "nameOriginal": "Guonei City",
+          "lng": 126.176194444,
+          "lat": 41.1387222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1135-001",
+          "ref": "1135-001",
+          "name": "Wunu Mountain City",
+          "nameOriginal": "Wunu Mountain City",
+          "lng": 125.41844,
+          "lat": 41.329835,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1135-003",
+          "ref": "1135-003",
+          "name": "Wandu Mountain City",
+          "nameOriginal": "Wandu Mountain City",
+          "lng": 126.115527778,
+          "lat": 41.1642222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1135-005",
+          "ref": "1135-005",
+          "name": "Changchuan Tomb No. 1, 2, 4",
+          "nameOriginal": "Changchuan Tomb No. 1, 2, 4",
+          "lng": 126.337972222,
+          "lat": 41.2623611111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1135-004",
+          "ref": "1135-004",
+          "name": "Ranmou Tomb and Huanwen Tomb",
+          "nameOriginal": "Ranmou Tomb and Huanwen Tomb",
+          "lng": 126.2755,
+          "lat": 41.1861388889,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1135/",
+      "aggregatePoint": {
+        "lon": 126.06472688880001,
+        "lat": 41.21625588888
+      }
+    },
+    {
+      "id": "1110",
+      "name": "澳门历史城区",
+      "nameOriginalZh": "澳门历史城区",
+      "nameEn": "Historic Centre of Macao",
+      "summary": "澳门是一个繁华兴盛的港口，在国际贸易发展中有着重要的战略地位。从16世纪中叶开始，澳门就处于葡萄牙统治之下，直到1999年中国对澳门恢复行使主权。澳门历史城区保留着葡萄牙和中国风格的古老街道、住宅、宗教和公共建筑，见证了东西方美学、文化、建筑和技术影响力的交融。城区还保留了一座堡垒和一座中国最古老的灯塔。此城区是在国际贸易蓬勃发展的基础上，中西方交流最早且持续沟通的见证。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2005,
+      "secondaryDates": "2005",
+      "criteria": "(ii)(iii)(iv)",
+      "areaHectares": 16.1678,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-1110-002",
+          "ref": "1110-002",
+          "name": "Zone 2 (Guia Hill)",
+          "nameOriginal": "Zone 2 (Guia Hill)",
+          "lng": 113.5505555556,
+          "lat": 22.1983333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1110-001",
+          "ref": "1110-001",
+          "name": "Zone 1 (Between Mount Hill and Barra Hill)",
+          "nameOriginal": "Zone 1 (Between Mount Hill and Barra Hill)",
+          "lng": 113.5363888889,
+          "lat": 22.1911111111,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1110/",
+      "aggregatePoint": {
+        "lon": 113.54347222225,
+        "lat": 22.1947222222
+      }
+    },
+    {
+      "id": "1114",
+      "name": "殷墟",
+      "nameOriginalZh": "殷墟",
+      "nameEn": "Yin Xu",
+      "summary": "殷墟考古遗址靠近安阳市，位于北京以南约500公里处，是商代晚期（公元前1300至1046年）的古代都城，代表了中国早期文化、工艺和科学的黄金时代，是中国青铜器时代最繁荣的时期。在殷墟遗址出土了大量王室陵墓、宫殿以及中国后期建筑的原型。遗址中的宫殿宗庙区（1000米×650米）拥有80处房屋地基，还有唯一一座保存完好的商代王室成员大墓“妇好墓”。殷墟出土的大量工艺精美的陪葬品证明了商代手工业的先进水平，现在它们是中国的国宝之一。在殷墟发现了大量甲骨窖穴。甲骨上的文字对于证明中国古代信仰、社会体系以及汉字这一世界上最古老的书写体系之一的发展有着不可估量的价值。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2006,
+      "secondaryDates": "2006",
+      "criteria": "(ii)(iii)(iv)",
+      "areaHectares": 414.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-1114-002",
+          "ref": "1114-002",
+          "name": "Royal Tombs Area",
+          "nameOriginal": "Royal Tombs Area",
+          "lng": 114.309229,
+          "lat": 36.141976,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1114-001",
+          "ref": "1114-001",
+          "name": "Palace and Royal Ancestral Shrines Area",
+          "nameOriginal": "Palace and Royal Ancestral Shrines Area",
+          "lng": 114.325162,
+          "lat": 36.121978,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1114/",
+      "aggregatePoint": {
+        "lon": 114.3171955,
+        "lat": 36.131977
+      }
+    },
+    {
+      "id": "1213",
+      "name": "四川大熊猫栖息地",
+      "nameOriginalZh": "四川大熊猫栖息地",
+      "nameEn": "Sichuan Giant Panda Sanctuaries - Wolong, Mt Siguniang and Jiajin Mountains",
+      "summary": "四川大熊猫栖息地面积924 500平方公里，目前全世界30%以上的濒危野生大熊猫都生活在那里，包括邛崃山和夹金山的七个自然保护区和九个景区，是全球最大、最完整的大熊猫栖息地，为第三纪原始热带森林遗迹，也是最重要的圈养大熊猫繁殖地。这里也是小熊猫、雪豹及云豹等全球严重濒危动物的栖息地。栖息地还是世界上除热带雨林以外植物种类最丰富的地区之一，生长着属于1000多个属种的5000到6000种植物。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 2006,
+      "secondaryDates": "2006",
+      "criteria": "(x)",
+      "areaHectares": 924500.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1213",
+          "ref": "1213",
+          "name": "Sichuan Giant Panda Sanctuaries - Wolong, Mt Siguniang and Jiajin Mountains",
+          "nameOriginal": "Sichuan Giant Panda Sanctuaries - Wolong, Mt Siguniang and Jiajin Mountains",
+          "lng": 103.0,
+          "lat": 30.8333333333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1213/",
+      "aggregatePoint": {
+        "lon": 103.0,
+        "lat": 30.8333333333
+      }
+    },
+    {
+      "id": "1112",
+      "name": "开平碉楼与村落",
+      "nameOriginalZh": "开平碉楼与村落",
+      "nameEn": "Kaiping Diaolou and Villages",
+      "summary": "开平碉楼与村落以广东省开平市用于防卫的多层塔楼式乡村民居——雕镂而著称，展现了中西建筑和装饰形式复杂而灿烂的融合，表现了19世纪末及20世纪初开平侨民在几个南亚国家、澳洲以及北美国家发展进程中的重要作用，以及海外开平人与其故里的密切联系。此次收录的遗产包括四组共计20座碉楼，是村落群中近1800座塔楼的代表，代表了近五个世纪塔楼建筑的颠峰，也展现了散居国外的华侨与故土之间仍然紧密的联系。这些建筑分为三种形式：由若干户人家共同兴建的众楼，为临时避难之用，现存473座；由富有人家独自建造的居楼，同时具有防卫和居住的功能，现存1149座；以及出现时间最晚的更楼，为联防预警之用，现存221座。也可分为石楼、土楼、青砖楼、钢筋水泥楼，反映了中西方建筑风格复杂而完美的融合。碉楼与周围的乡村景观和谐共生，见证了明代以来以防匪为目的的当地建筑传统的最后繁荣。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2007,
+      "secondaryDates": "2007",
+      "criteria": "(ii)(iii)(iv)",
+      "areaHectares": 371.948,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 4,
+      "components": [
+        {
+          "id": "whc-1112-004",
+          "ref": "1112-004",
+          "name": "Jingjiangli Village",
+          "nameOriginal": "Jingjiangli Village",
+          "lng": 112.525727,
+          "lat": 22.258774,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1112-003",
+          "ref": "1112-003",
+          "name": "Majianlong Village Cluster",
+          "nameOriginal": "Majianlong Village Cluster",
+          "lng": 112.5658611111,
+          "lat": 22.2855194444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1112-001",
+          "ref": "1112-001",
+          "name": "Yinglong Lou (at Sanmenli Village)",
+          "nameOriginal": "Yinglong Lou (at Sanmenli Village)",
+          "lng": 112.6138861111,
+          "lat": 22.3572194444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1112-002",
+          "ref": "1112-002",
+          "name": "Zili Village and the Fang Clan Watch Tower",
+          "nameOriginal": "Zili Village and the Fang Clan Watch Tower",
+          "lng": 112.579125,
+          "lat": 22.3732388889,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1112/",
+      "aggregatePoint": {
+        "lon": 112.57114980555,
+        "lat": 22.318687944425
+      }
+    },
+    {
+      "id": "1248",
+      "name": "中国南方喀斯特",
+      "nameOriginalZh": "中国南方喀斯特",
+      "nameEn": "South China Karst",
+      "summary": "中国南方喀斯特是世界上最壮观的湿热带-亚热带喀斯特景观之一，分布在贵州、广西、云南、重庆等省，占地面积共计97，125公顷。它包含了最重要的岩溶地貌类型，包括塔状岩溶，尖顶岩溶和锥形岩溶地层，以及其他壮观的特征，如天然桥梁，峡谷和大型洞穴系统。石林被公认为世界上最具参考价值的最高等级自然现象。荔波的锥体和塔状溶岩也被认为是这些岩溶类型的世界参考点，形成了独特而美丽的景观。武隆喀斯特因其巨大的落水洞、天然桥梁和洞窟而入选。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 2007,
+      "secondaryDates": "2007, 2014",
+      "criteria": "(vii)(viii)",
+      "areaHectares": 97125.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 12,
+      "components": [
+        {
+          "id": "whc-1248bis-010",
+          "ref": "1248bis-010",
+          "name": "Shibing Karst",
+          "nameOriginal": "Shibing Karst",
+          "lng": 108.094444444,
+          "lat": 27.1711111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-011",
+          "ref": "1248bis-011",
+          "name": "Jinfoshan Karst",
+          "nameOriginal": "Jinfoshan Karst",
+          "lng": 107.199722222,
+          "lat": 29.0083333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-012",
+          "ref": "1248bis-012",
+          "name": "Huanjiang Karst",
+          "nameOriginal": "Huanjiang Karst",
+          "lng": 107.994444444,
+          "lat": 25.1669444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-004",
+          "ref": "1248bis-004",
+          "name": "Libo Karst – ‘Dongduo’",
+          "nameOriginal": "Libo Karst – ‘Dongduo’",
+          "lng": 107.991944444,
+          "lat": 25.2188888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-007",
+          "ref": "1248bis-007",
+          "name": "Wulong Karst – Furong Cave",
+          "nameOriginal": "Wulong Karst – Furong Cave",
+          "lng": 107.903333333,
+          "lat": 29.23,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-003",
+          "ref": "1248bis-003",
+          "name": "Libo Karst – ‘Xiaoqijong’",
+          "nameOriginal": "Libo Karst – ‘Xiaoqijong’",
+          "lng": 107.714166667,
+          "lat": 25.2772222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-001",
+          "ref": "1248bis-001",
+          "name": "Shilin Karst – Naigu Stone Forest",
+          "nameOriginal": "Shilin Karst – Naigu Stone Forest",
+          "lng": 103.353611111,
+          "lat": 24.9088888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-002",
+          "ref": "1248bis-002",
+          "name": "Shilin Karst – ‘Suogeyi Village’",
+          "nameOriginal": "Shilin Karst – ‘Suogeyi Village’",
+          "lng": 103.344166667,
+          "lat": 24.7177777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-006",
+          "ref": "1248bis-006",
+          "name": "Wulong Karst – Three Natural Bridges",
+          "nameOriginal": "Wulong Karst – Three Natural Bridges",
+          "lng": 107.797222222,
+          "lat": 29.4375,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-008",
+          "ref": "1248bis-008",
+          "name": "Guilin Karst - Putao Fenling Karst Section",
+          "nameOriginal": "Guilin Karst - Putao Fenling Karst Section",
+          "lng": 110.354444444,
+          "lat": 24.9233333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-009",
+          "ref": "1248bis-009",
+          "name": "Guilin Karst - Lijiang Fengcong Karst Section",
+          "nameOriginal": "Guilin Karst - Lijiang Fengcong Karst Section",
+          "lng": 110.421111111,
+          "lat": 25.0022222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1248bis-005",
+          "ref": "1248bis-005",
+          "name": "Wulong Karst – Qingkou Giant Doline (Tiankeng)",
+          "nameOriginal": "Wulong Karst – Qingkou Giant Doline (Tiankeng)",
+          "lng": 108.003611111,
+          "lat": 29.6025,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1248/",
+      "aggregatePoint": {
+        "lon": 107.51435185166667,
+        "lat": 26.638726851841668
+      }
+    },
+    {
+      "id": "1113",
+      "name": "福建土楼",
+      "nameOriginalZh": "福建土楼",
+      "nameEn": "Fujian Tulou",
+      "summary": "福建土楼建于15至20世纪期间，位于台湾海峡内陆地区福建省西南部，分布在120多公里范围内，共包含46栋建筑物。这些建造在稻田、茶叶和烟草田间的土楼为土质建筑。土楼通常为多层，建筑内沿为圆形或方形，每座土楼可供800人居住。土楼最初是为防御目的而建造，围绕中央的开放式庭院，只有一个入口，一楼以上方有对外侧的窗户。作为以土作墙而建造起来的集体建筑， 土楼实际上成为了村寨，常常被称为“家族的小王国”或“繁华的小城市”。土楼的外墙高大坚实、屋顶覆以瓦片，形成宽阔的屋檐。最精致的建筑可以追溯到17和18世纪。建筑内部纵向区分不同家庭，每户每层拥有两到三个房间。与其朴实的外墙相反，土楼内部是为舒适性而建造的，并具有极高的装饰性。土楼以其建筑传统和功能作为典型范例被列入，它体现了一种特定类型的公共生活和防御组织，并且体现了人类居住与自然环境和谐相处。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2008,
+      "secondaryDates": "2008",
+      "criteria": "(iii)(iv)(v)",
+      "areaHectares": 152.65,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 10,
+      "components": [
+        {
+          "id": "whc-1113-009",
+          "ref": "1113-009",
+          "name": "Hegui Lou",
+          "nameOriginal": "Hegui Lou",
+          "lng": 117.0875,
+          "lat": 24.6611111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-005",
+          "ref": "1113-005",
+          "name": "Zhenfu Lou",
+          "nameOriginal": "Zhenfu Lou",
+          "lng": 116.9497222222,
+          "lat": 24.635,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-004",
+          "ref": "1113-004",
+          "name": "Yanxiang Lou",
+          "nameOriginal": "Yanxiang Lou",
+          "lng": 116.97,
+          "lat": 24.6091666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-008",
+          "ref": "1113-008",
+          "name": "Huaiyuan Lou",
+          "nameOriginal": "Huaiyuan Lou",
+          "lng": 117.0883333333,
+          "lat": 24.6744444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-010",
+          "ref": "1113-010",
+          "name": "Dadi Tulou Cluster",
+          "nameOriginal": "Dadi Tulou Cluster",
+          "lng": 117.6858333333,
+          "lat": 25.0230555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-001",
+          "ref": "1113-001",
+          "name": "Chuxi Tulou Cluster",
+          "nameOriginal": "Chuxi Tulou Cluster",
+          "lng": 116.9002777778,
+          "lat": 24.5508333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-003",
+          "ref": "1113-003",
+          "name": "Gaobei Tulou Cluster",
+          "nameOriginal": "Gaobei Tulou Cluster",
+          "lng": 117.0036111111,
+          "lat": 24.6636111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-007",
+          "ref": "1113-007",
+          "name": "Hekeng Tulou Cluster",
+          "nameOriginal": "Hekeng Tulou Cluster",
+          "lng": 117.0536111111,
+          "lat": 24.6508333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-002",
+          "ref": "1113-002",
+          "name": "Hokgkeng Tulou Cluster",
+          "nameOriginal": "Hokgkeng Tulou Cluster",
+          "lng": 116.9727777778,
+          "lat": 24.6769444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1113-006",
+          "ref": "1113-006",
+          "name": "Tianloukeng Tulou Cluster",
+          "nameOriginal": "Tianloukeng Tulou Cluster",
+          "lng": 117.0552777778,
+          "lat": 24.5872222222,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1113/",
+      "aggregatePoint": {
+        "lon": 117.07669444444,
+        "lat": 24.67322222221
+      }
+    },
+    {
+      "id": "1292",
+      "name": "三清山国家公园",
+      "nameOriginalZh": "三清山国家公园",
+      "nameEn": "Mount Sanqingshan National Park",
+      "summary": "Mount Sanqingshan National Park, a 22,950 ha property located in the west of the Huyaiyu mountain range in the northeast of Jiangxi Province (in the east of central China) has been inscribed for its exceptional scenic quality, marked by the concentration of fantastically shaped pillars and peaks: 48 granite peaks and 89 granite pillars, many of which resemble human or animal silhouettes. The natural beauty of the 1,817 metre high Mount Huaiyu is further enhanced by the juxtaposition of granite features with the vegetation and particular meteorological conditions which make for an ever-changing and arresting landscape with bright halos on clouds and white rainbows. The area is subject to a combination of subtropical monsoonal and maritime influences and forms an island of temperate forest above the surrounding subtropical landscape. It also features forests and numerous waterfalls, some of them 60 metres in height, lakes and springs.",
+      "summaryLanguage": "en",
+      "category": "Natural",
+      "inscribedYear": 2008,
+      "secondaryDates": "2008",
+      "criteria": "(vii)",
+      "areaHectares": 22950.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1292",
+          "ref": "1292",
+          "name": "Mount Sanqingshan National Park",
+          "nameOriginal": "Mount Sanqingshan National Park",
+          "lng": 118.0644444444,
+          "lat": 28.9158333333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1292/",
+      "aggregatePoint": {
+        "lon": 118.0644444444,
+        "lat": 28.9158333333
+      }
+    },
+    {
+      "id": "1279",
+      "name": "五台山",
+      "nameOriginalZh": "五台山",
+      "nameEn": "Mount Wutai",
+      "summary": "With its five flat peaks, Mount Wutai is a sacred Buddhist mountain. The cultural landscape is home to forty-one monasteries and includes the East Main Hall of Foguang Temple, the highest surviving timber building of the Tang dynasty, with life-size clay sculptures. It also features the Ming dynasty Shuxiang Temple with a huge complex of 500 statues representing Buddhist stories woven into three-dimensional pictures of mountains and water. Overall, the buildings on the site catalogue the way in which Buddhist architecture developed and influenced palace building in China for over a millennium. Mount Wutai, literally, 'the five terrace mountain', is the highest in Northern China and is remarkable for its morphology of precipitous slopes with five open treeless peaks. Temples have been built on this site from the 1st century AD to the early 20th century.",
+      "summaryLanguage": "en",
+      "category": "Cultural",
+      "inscribedYear": 2009,
+      "secondaryDates": "2009",
+      "criteria": "(ii)(iii)(iv)",
+      "areaHectares": 18415.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-1279-001",
+          "ref": "1279-001",
+          "name": "Taihuai",
+          "nameOriginal": "Taihuai",
+          "lng": 113.5633333333,
+          "lat": 39.0305555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1279-002",
+          "ref": "1279-002",
+          "name": "Foguang Temple",
+          "nameOriginal": "Foguang Temple",
+          "lng": 113.3494444444,
+          "lat": 38.8822222222,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1279/",
+      "aggregatePoint": {
+        "lon": 113.45638888885,
+        "lat": 38.9563888889
+      }
+    },
+    {
+      "id": "1305",
+      "name": "登封 “天地之中”历史古迹",
+      "nameOriginalZh": "登封 “天地之中”历史古迹",
+      "nameEn": "Historic Monuments of Dengfeng in “The Centre of Heaven and Earth”",
+      "summary": "位于中国河南省的嵩山，被认为是具有神圣意义的中岳。在海拔1500米的嵩山脚下，距河南省登封市不远，有8 座占地共40平方公里的建筑群，其中包括三座汉代古阙，以及中国最古老的道教建筑遗址——中岳庙、周公测景台与登封观星台等等。这些建筑物历经九个朝代修建而成，它们不仅以不同的方式展示了天地之中的概念，还体现了嵩山作为虔诚的宗教中心的力量。登封历史建筑群是古代建筑中用于祭祀、科学、技术及教育活动的最佳典范之一。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2010,
+      "secondaryDates": "2010",
+      "criteria": "(iii)",
+      "areaHectares": 825.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 8,
+      "components": [
+        {
+          "id": "whc-1305-005",
+          "ref": "1305-005",
+          "name": "Architectural Complex of Shaolin Temple (Kernel Compound, Chuzu Temple, Pagoda Forest)",
+          "nameOriginal": "Architectural Complex of Shaolin Temple (Kernel Compound, Chuzu Temple, Pagoda Forest)",
+          "lng": 112.9355138889,
+          "lat": 34.5072388889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1305-008",
+          "ref": "1305-008",
+          "name": "Observatory",
+          "nameOriginal": "Observatory",
+          "lng": 113.1412444444,
+          "lat": 34.3997138889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1305-003",
+          "ref": "1305-003",
+          "name": "Qimu Que Gates",
+          "nameOriginal": "Qimu Que Gates",
+          "lng": 113.0412444444,
+          "lat": 34.4741444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1305-006",
+          "ref": "1305-006",
+          "name": "Huishan Temple",
+          "nameOriginal": "Huishan Temple",
+          "lng": 112.9988666667,
+          "lat": 34.4933888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1305-002",
+          "ref": "1305-002",
+          "name": "Shaoshi Que Gates",
+          "nameOriginal": "Shaoshi Que Gates",
+          "lng": 112.9770027778,
+          "lat": 34.4930388889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1305-004",
+          "ref": "1305-004",
+          "name": "Songye Temple Pagoda",
+          "nameOriginal": "Songye Temple Pagoda",
+          "lng": 113.0159277778,
+          "lat": 34.5016194444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1305-001",
+          "ref": "1305-001",
+          "name": "Taishi Que Gates, Zhongue Temple",
+          "nameOriginal": "Taishi Que Gates, Zhongue Temple",
+          "lng": 113.0677194444,
+          "lat": 34.4587472222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1305-007",
+          "ref": "1305-007",
+          "name": "Songyang Academy of Classical Learning",
+          "nameOriginal": "Songyang Academy of Classical Learning",
+          "lng": 113.0272027778,
+          "lat": 34.4819444444,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1305/",
+      "aggregatePoint": {
+        "lon": 113.025590277775,
+        "lat": 34.476229513875
+      }
+    },
+    {
+      "id": "1335",
+      "name": "中国丹霞",
+      "nameOriginalZh": "中国丹霞",
+      "nameEn": "China Danxia",
+      "summary": "中国丹霞是中国境内由陆相红色砂砾岩在内生力量（包括隆起）和外来力量（包括风化和侵蚀）共同作用下形成的各种地貌景观的总称。这一遗产包括中国西南部亚热带地区的6处遗址。它们的共同特点是壮观的红色悬崖以及一系列侵蚀地貌，包括雄伟的天然岩柱、岩塔、沟壑、峡谷和瀑布等。这里跌宕起伏的地貌，对保护包括约400种稀有或受威胁物种在内的亚热带常绿阔叶林和许多动植物物起到了重要作用。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 2010,
+      "secondaryDates": "2010",
+      "criteria": "(vii)(viii)",
+      "areaHectares": 82151.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 9,
+      "components": [
+        {
+          "id": "whc-1335-005",
+          "ref": "1335-005",
+          "name": "Langshan",
+          "nameOriginal": "Langshan",
+          "lng": 110.7791666667,
+          "lat": 26.34,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1335-006",
+          "ref": "1335-006",
+          "name": "Danxiashan",
+          "nameOriginal": "Danxiashan",
+          "lng": 113.7033333333,
+          "lat": 24.9652777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1335-009",
+          "ref": "1335-009",
+          "name": "Jianglangshan",
+          "nameOriginal": "Jianglangshan",
+          "lng": 118.56,
+          "lat": 28.529,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1335-001",
+          "ref": "1335-001",
+          "name": "Chishui - West Section",
+          "nameOriginal": "Chishui - West Section",
+          "lng": 105.7941666667,
+          "lat": 28.3697222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1335-002",
+          "ref": "1335-002",
+          "name": "Chishui - East Section",
+          "nameOriginal": "Chishui - East Section",
+          "lng": 106.0425,
+          "lat": 28.4219444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1335-003",
+          "ref": "1335-003",
+          "name": "Taining - North Section",
+          "nameOriginal": "Taining - North Section",
+          "lng": 117.2186111111,
+          "lat": 27.0102777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1335-004",
+          "ref": "1335-004",
+          "name": "Taining - South Section",
+          "nameOriginal": "Taining - South Section",
+          "lng": 117.039444444,
+          "lat": 26.8655555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1335-008",
+          "ref": "1335-008",
+          "name": "Longhushan: Guifeng Section",
+          "nameOriginal": "Longhushan: Guifeng Section",
+          "lng": 117.419444444,
+          "lat": 28.3175,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1335-007",
+          "ref": "1335-007",
+          "name": "Longhushan: Longhushan Section",
+          "nameOriginal": "Longhushan: Longhushan Section",
+          "lng": 116.9847222222,
+          "lat": 28.0708333333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1335/",
+      "aggregatePoint": {
+        "lon": 113.72682098755556,
+        "lat": 27.4322345679
+      }
+    },
+    {
+      "id": "1334",
+      "name": "杭州西湖文化景观",
+      "nameOriginalZh": "杭州西湖文化景观",
+      "nameEn": "West Lake Cultural Landscape of Hangzhou",
+      "summary": "自公元9世纪以来，西湖的湖光山色引得无数文人骚客、艺术大师吟咏兴叹、泼墨挥毫。景区内遍布庙宇、亭台、宝塔、园林，其间点缀着奇花异木、岸堤岛屿，为江南的杭州城增添了无限美景。数百年来，西湖景区对中国其他地区乃至日本和韩国的园林设计都产生了影响，在景观营造的文化传统中，西湖是对天人合一这一理想境界的最佳阐释。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2011,
+      "secondaryDates": "2011",
+      "criteria": "(ii)(iii)",
+      "areaHectares": 3322.88,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1334-001",
+          "ref": "1334-001",
+          "name": "West Lake Cultural Landscape of Hangzhou",
+          "nameOriginal": "West Lake Cultural Landscape of Hangzhou",
+          "lng": 120.1408333333,
+          "lat": 30.2375,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1334/",
+      "aggregatePoint": {
+        "lon": 120.1408333333,
+        "lat": 30.2375
+      }
+    },
+    {
+      "id": "1388",
+      "name": "澄江化石遗址",
+      "nameOriginalZh": "澄江化石遗址",
+      "nameEn": "Chengjiang Fossil Site",
+      "summary": "A hilly 512 ha site in Yunnan province, Chengjiang’s fossils present the most complete record of an early Cambrian marine community with exceptionally preserved biota, displaying the anatomy of hard and soft tissues in a very wide variety of organisms, invertebrate and vertebrate. They record the early establishment of a complex marine ecosystem. The site documents at least sixteen phyla and a variety of enigmatic groups as well as about 196 species, presenting exceptional testimony to the rapid diversification of life on Earth 530 million years ago, when almost all of today’s major animal groups emerged. It opens a palaeobiological window of great significance to scholarship.",
+      "summaryLanguage": "en",
+      "category": "Natural",
+      "inscribedYear": 2012,
+      "secondaryDates": "2012",
+      "criteria": "(viii)",
+      "areaHectares": 512.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1388",
+          "ref": "1388",
+          "name": "Chengjiang Fossil Site",
+          "nameOriginal": "Chengjiang Fossil Site",
+          "lng": 102.9772222222,
+          "lat": 24.6688888889,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1388/",
+      "aggregatePoint": {
+        "lon": 102.9772222222,
+        "lat": 24.6688888889
+      }
+    },
+    {
+      "id": "1389",
+      "name": "元上都遗址",
+      "nameOriginalZh": "元上都遗址",
+      "nameEn": "Site of Xanadu",
+      "summary": "North of the Great Wall, the Site of Xanadu encompasses the remains of Kublai Khan’s legendary capital city, designed by the Mongol ruler’s Chinese advisor Liu Bingzhdong in 1256. Over a surface area of 25,000 ha, the site was a unique attempt to assimilate the nomadic Mongolian and Han Chinese cultures. From this base, Kublai Khan established the Yuan dynasty that ruled China over a century, extending its boundaries across Asia. The religious debate that took place here resulted in the dissemination of Tibetan Buddhism over north-east Asia, a cultural and religious tradition still practised in many areas today. The site was planned according to traditional Chinese feng shui in relation to the nearby mountains and river. It features the remains of the city, including temples, palaces, tombs, nomadic encampments and the Tiefan’gang Canal, along with other waterworks.",
+      "summaryLanguage": "en",
+      "category": "Cultural",
+      "inscribedYear": 2012,
+      "secondaryDates": "2012",
+      "criteria": "(ii)(iii)(iv)",
+      "areaHectares": 25131.27,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1389",
+          "ref": "1389",
+          "name": "Site of Xanadu",
+          "nameOriginal": "Site of Xanadu",
+          "lng": 116.1851277778,
+          "lat": 42.358,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1389/",
+      "aggregatePoint": {
+        "lon": 116.1851277778,
+        "lat": 42.358
+      }
+    },
+    {
+      "id": "1111",
+      "name": "红河哈尼梯田文化景观",
+      "nameOriginalZh": null,
+      "nameEn": "Cultural Landscape of Honghe Hani Rice Terraces",
+      "summary": "The Cultural Landscape of Honghe Hani Rice Terraces, China covers 16,603-hectares in Southern Yunnan. It is marked by spectacular terraces that cascade down the slopes of the towering Ailao Mountains to the banks of the Hong River. Over the past 1,300 years, the Hani people have developed a complex system of channels to bring water from the forested mountaintops to the terraces. They have also created an integrated farming system that involves buffalos, cattle, ducks, fish and eel and supports the production of red rice, the area’s primary crop. The inhabitants worship the sun, moon, mountains, rivers, forests and other natural phenomena including fire. They live in 82 villages situated between the mountaintop forests and the terraces. The villages feature traditional thatched “mushroom” houses. The resilient land management system of the rice terraces demonstrates extraordinary harmony between people and their environment, both visually and ecologically, based on exceptional and long-standing social and religious structures.",
+      "summaryLanguage": "en",
+      "category": "Cultural",
+      "inscribedYear": 2013,
+      "secondaryDates": "2013",
+      "criteria": "(iii)(v)",
+      "areaHectares": 16603.22,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1111",
+          "ref": "1111",
+          "name": "Cultural Landscape of Honghe Hani Rice Terraces",
+          "nameOriginal": "Cultural Landscape of Honghe Hani Rice Terraces",
+          "lng": 102.7799805556,
+          "lat": 23.0932777778,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1111/",
+      "aggregatePoint": {
+        "lon": 102.7799805556,
+        "lat": 23.0932777778
+      }
+    },
+    {
+      "id": "1414",
+      "name": "新疆天山",
+      "nameOriginalZh": null,
+      "nameEn": "Xinjiang Tianshan",
+      "summary": "Xinjiang Tianshan comprises four components—Tomur, Kalajun-Kuerdening, Bayinbukuke and Bogda— that total 606,833 hectares. They are part of the Tianshan mountain system of Central Asia, one of the largest mountain ranges in the world. Xinjiang Tianshan presents unique physical geographic features and scenically beautiful areas including spectacular snow and snowy mountains glacier-capped peaks, undisturbed forests and meadows, clear rivers and lakes and red bed canyons. These landscapes contrast with the vast adjacent desert landscapes, creating a striking visual contrast between hot and cold environments, dry and wet, desolate and luxuriant. The landforms and ecosystems of the site have been preserved since the Pliocene epoch and present an outstanding example of ongoing biological and ecological evolutionary processes. The site also extends into the Taklimakan Desert, one of the world’s largest and highest deserts, known for its large dune forms and great dust storms. Xinjiang Tianshan is moreover an important habitat for endemic and relic flora species, some rare and endangered.",
+      "summaryLanguage": "en",
+      "category": "Natural",
+      "inscribedYear": 2013,
+      "secondaryDates": "2013",
+      "criteria": "(vii)(ix)",
+      "areaHectares": 606833.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 4,
+      "components": [
+        {
+          "id": "whc-1414-001",
+          "ref": "1414-001",
+          "name": "Tomur",
+          "nameOriginal": "Tomur",
+          "lng": 80.3541666667,
+          "lat": 41.9683333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1414-004",
+          "ref": "1414-004",
+          "name": "Bogda",
+          "nameOriginal": "Bogda",
+          "lng": 88.2866666667,
+          "lat": 43.8333333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1414-003",
+          "ref": "1414-003",
+          "name": "Bayinbuluke",
+          "nameOriginal": "Bayinbuluke",
+          "lng": 84.1638888889,
+          "lat": 42.7980555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1414-002",
+          "ref": "1414-002",
+          "name": "Kalajun-Kuerdening",
+          "nameOriginal": "Kalajun-Kuerdening",
+          "lng": 82.6361111111,
+          "lat": 43.0083333333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1414/",
+      "aggregatePoint": {
+        "lon": 83.86020833335,
+        "lat": 42.902013888875004
+      }
+    },
+    {
+      "id": "1442",
+      "name": "丝绸之路：长安—天山廊道的路网",
+      "nameOriginalZh": null,
+      "nameEn": "Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
+      "summary": "This property is a 5,000 km section of the extensive Silk Roads network, stretching from Chang’an/Luoyang, the central capital of China in the Han and Tang dynasties, to the Zhetysu region of Central Asia. It took shape between the 2nd century BC and 1st century AD and remained in use until the 16th century, linking multiple civilizations and facilitating far-reaching exchanges of activities in trade, religious beliefs, scientific knowledge, technological innovation, cultural practices and the arts. The thirty-three components included in the routes network include capital cities and palace complexes of various empires and Khan kingdoms, trading settlements, Buddhist cave temples, ancient paths, posthouses, passes, beacon towers, sections of The Great Wall, fortifications, tombs and religious buildings.",
+      "summaryLanguage": "en",
+      "category": "Cultural",
+      "inscribedYear": 2014,
+      "secondaryDates": "2014",
+      "criteria": "(ii)(iii)(v)",
+      "areaHectares": 42668.16,
+      "inDanger": false,
+      "countries": [
+        "China",
+        "Kyrgyzstan",
+        "Kazakhstan"
+      ],
+      "isoCodes": [
+        "CN",
+        "KG",
+        "KZ"
+      ],
+      "transboundary": true,
+      "declaredComponentCount": 33,
+      "components": [
+        {
+          "id": "whc-1442-014",
+          "ref": "1442-014",
+          "name": "Site of Kulan",
+          "nameOriginal": "Site of Kulan",
+          "lng": 72.7494444444,
+          "lat": 42.9144444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-015",
+          "ref": "1442-015",
+          "name": "Site of Ornek",
+          "nameOriginal": "Site of Ornek",
+          "lng": 72.1477777777,
+          "lat": 42.8944444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-012",
+          "ref": "1442-012",
+          "name": "Site of Talgar",
+          "nameOriginal": "Site of Talgar",
+          "lng": 77.2222222223,
+          "lat": 43.2777777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-013",
+          "ref": "1442-013",
+          "name": "Site of Aktobe",
+          "nameOriginal": "Site of Aktobe",
+          "lng": 74.0336111111,
+          "lat": 43.2261111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-011",
+          "ref": "1442-011",
+          "name": "Site of Kayalyk",
+          "nameOriginal": "Site of Kayalyk",
+          "lng": 80.2605555556,
+          "lat": 45.6655555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-016",
+          "ref": "1442-016",
+          "name": "Site of Akyrtas",
+          "nameOriginal": "Site of Akyrtas",
+          "lng": 71.8027777778,
+          "lat": 42.9536111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-017",
+          "ref": "1442-017",
+          "name": "Site of Kostobe",
+          "nameOriginal": "Site of Kostobe",
+          "lng": 71.5236111111,
+          "lat": 42.99,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-006",
+          "ref": "1442-006",
+          "name": "Site of Yar City",
+          "nameOriginal": "Site of Yar City",
+          "lng": 89.0616666667,
+          "lat": 42.9525,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-032",
+          "ref": "1442-032",
+          "name": "兴教寺塔",
+          "nameOriginal": "Xingjiaosi Pagodas",
+          "lng": 109.034166667,
+          "lat": 34.0913888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-033",
+          "ref": "1442-033",
+          "name": "张骞墓",
+          "nameOriginal": "Tomb of Zhang Qian",
+          "lng": 107.291111111,
+          "lat": 33.1588888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-005",
+          "ref": "1442-005",
+          "name": "Site of Qocho City",
+          "nameOriginal": "Site of Qocho City",
+          "lng": 89.5277777778,
+          "lat": 42.8525,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-022",
+          "ref": "1442-022",
+          "name": "Site of Yumen Pass",
+          "nameOriginal": "Site of Yumen Pass",
+          "lng": 93.8638888889,
+          "lat": 40.3536111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-024",
+          "ref": "1442-024",
+          "name": "Site of Karamergen",
+          "nameOriginal": "Site of Karamergen",
+          "lng": 75.6630555556,
+          "lat": 45.9080555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-020",
+          "ref": "1442-020",
+          "name": "Site of Suoyang City",
+          "nameOriginal": "Site of Suoyang City",
+          "lng": 96.2030555556,
+          "lat": 40.2466666666,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-026",
+          "ref": "1442-026",
+          "name": "Subash Buddhist Ruins",
+          "nameOriginal": "Subash Buddhist Ruins",
+          "lng": 83.0511111111,
+          "lat": 41.8558333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-029",
+          "ref": "1442-029",
+          "name": "Bin County Cave Temple",
+          "nameOriginal": "Bin County Cave Temple",
+          "lng": 107.992222222,
+          "lat": 35.0733333334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-007",
+          "ref": "1442-007",
+          "name": "Site of Bashbaliq City",
+          "nameOriginal": "Site of Bashbaliq City",
+          "lng": 89.2075,
+          "lat": 44.0969444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-023",
+          "ref": "1442-023",
+          "name": "Kizilgaha Beacon Tower",
+          "nameOriginal": "Kizilgaha Beacon Tower",
+          "lng": 82.8986111111,
+          "lat": 41.7902777777,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-030",
+          "ref": "1442-030",
+          "name": "大雁塔",
+          "nameOriginal": "Great Wild Goose Pagoda",
+          "lng": 108.959444444,
+          "lat": 34.2197222223,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-031",
+          "ref": "1442-031",
+          "name": "小雁塔",
+          "nameOriginal": "Small Wild Goose Pagoda",
+          "lng": 108.937222222,
+          "lat": 34.2408333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-025",
+          "ref": "1442-025",
+          "name": "Kizil Cave-Temple Complex",
+          "nameOriginal": "Kizil Cave-Temple Complex",
+          "lng": 82.5055555556,
+          "lat": 41.7838888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-021",
+          "ref": "1442-021",
+          "name": "Site of Xuanquan Posthouse",
+          "nameOriginal": "Site of Xuanquan Posthouse",
+          "lng": 95.3294444445,
+          "lat": 40.2647222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-027",
+          "ref": "1442-027",
+          "name": "Bingling Cave-Temple Complex",
+          "nameOriginal": "Bingling Cave-Temple Complex",
+          "lng": 103.0468055556,
+          "lat": 35.8078888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-028",
+          "ref": "1442-028",
+          "name": "Maijishan Cave-Temple Complex",
+          "nameOriginal": "Maijishan Cave-Temple Complex",
+          "lng": 106.002777778,
+          "lat": 34.3508333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-008",
+          "ref": "1442-008",
+          "name": "City of Suyab (Site of Ak-Beshim)",
+          "nameOriginal": "City of Suyab (Site of Ak-Beshim)",
+          "lng": 75.2033333333,
+          "lat": 42.8019444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-009",
+          "ref": "1442-009",
+          "name": "City of Balasagun (Site of Burana)",
+          "nameOriginal": "City of Balasagun (Site of Burana)",
+          "lng": 75.2502777778,
+          "lat": 42.7466666666,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-010",
+          "ref": "1442-010",
+          "name": "City of Nevaket (Site of Krasnaya Rechka)",
+          "nameOriginal": "City of Nevaket (Site of Krasnaya Rechka)",
+          "lng": 75.015,
+          "lat": 42.9122222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-019",
+          "ref": "1442-019",
+          "name": "Site of Shihao Section of Xiaohan Ancient Route",
+          "nameOriginal": "Site of Shihao Section of Xiaohan Ancient Route",
+          "lng": 111.509444444,
+          "lat": 34.7186111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-018",
+          "ref": "1442-018",
+          "name": "Site of Han’gu Pass of Han Dynasty in Xin’an County",
+          "nameOriginal": "Site of Han’gu Pass of Han Dynasty in Xin’an County",
+          "lng": 112.165833333,
+          "lat": 34.7205555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-003",
+          "ref": "1442-003",
+          "name": "唐长安城大明宫遗址",
+          "nameOriginal": "Site of Daming Palace in Chang’an City of Tang Dynasty",
+          "lng": 108.958333333,
+          "lat": 34.2958333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-004",
+          "ref": "1442-004",
+          "name": "隋唐洛阳城定鼎门遗址",
+          "nameOriginal": "Site of Dingding Gate, Luoyang City of Sui and Tang Dynasties",
+          "lng": 112.460555556,
+          "lat": 34.6327777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-002",
+          "ref": "1442-002",
+          "name": "汉魏洛阳城遗址",
+          "nameOriginal": "Site of Luoyang City from the Eastern Han to Northern Wei Dynasty",
+          "lng": 112.621388889,
+          "lat": 34.7311111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1442-001",
+          "ref": "1442-001",
+          "name": "汉长安城未央宫遗址",
+          "nameOriginal": "Site of Weiyang Palace in Chang’an City of the Western Han Dynasty",
+          "lng": 108.8572222222,
+          "lat": 34.3044444444,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1442/",
+      "aggregatePoint": {
+        "lon": 92.13202441075154,
+        "lat": 39.47981818180908
+      }
+    },
+    {
+      "id": "1443",
+      "name": "大运河",
+      "nameOriginalZh": null,
+      "nameEn": "The Grand Canal",
+      "summary": "The Grand Canal is a vast waterway system in the north-eastern and central-eastern plains of China, running from Beijing in the north to Zhejiang province in the south. Constructed in sections from the 5th century BC onwards, it was conceived as a unified means of communication for the Empire for the first time in the 7th century AD (Sui dynasty). This led to a series of gigantic construction sites, creating the world’s largest and most extensive civil engineering project prior to the Industrial Revolution. It formed the backbone of the Empire’s inland communication system, transporting grain and strategic raw materials, and supplying rice to feed the population. By the 13th century it consisted of more than 2,000 km of artificial waterways, linking five of China’s main river basins. It has played an important role in ensuring the country’s economic prosperity and stability and is still in use today as a major means of communication.",
+      "summaryLanguage": "en",
+      "category": "Cultural",
+      "inscribedYear": 2014,
+      "secondaryDates": "2014",
+      "criteria": "(i)(iii)(iv)",
+      "areaHectares": 20819.11,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 31,
+      "components": [
+        {
+          "id": "whc-1443bis-010",
+          "ref": "1443bis-010",
+          "name": "Qingkou Complex",
+          "nameOriginal": "Qingkou Complex",
+          "lng": 118.894444444,
+          "lat": 33.4027777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-028",
+          "ref": "1443bis-028",
+          "name": "Nanwang Complex",
+          "nameOriginal": "Nanwang Complex",
+          "lng": 116.417777778,
+          "lat": 35.7211111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-021",
+          "ref": "1443bis-021",
+          "name": "Ningbo Sanjiangkou",
+          "nameOriginal": "Ningbo Sanjiangkou",
+          "lng": 121.557222222,
+          "lat": 29.8747222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-006",
+          "ref": "1443bis-006",
+          "name": "Canal Site at Liuzi",
+          "nameOriginal": "Canal Site at Liuzi",
+          "lng": 116.603888889,
+          "lat": 33.8211111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-002",
+          "ref": "1443bis-002",
+          "name": "Site of Huiloa Granary",
+          "nameOriginal": "Site of Huiloa Granary",
+          "lng": 112.492777778,
+          "lat": 34.7130555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-009",
+          "ref": "1443bis-009",
+          "name": "Site of Liyang Granary",
+          "nameOriginal": "Site of Liyang Granary",
+          "lng": 114.539444444,
+          "lat": 35.6697222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-001",
+          "ref": "1443bis-001",
+          "name": "No.160 Site of Hanjia Granary",
+          "nameOriginal": "No.160 Site of Hanjia Granary",
+          "lng": 112.468333333,
+          "lat": 34.6938888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-031",
+          "ref": "1443bis-031",
+          "name": "Suqian Section of Zhong Canal",
+          "nameOriginal": "Suqian Section of Zhong Canal",
+          "lng": 118.165,
+          "lat": 34.02,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-020",
+          "ref": "1443bis-020",
+          "name": "Ningbo Section of Zhedong Canal",
+          "nameOriginal": "Ningbo Section of Zhedong Canal",
+          "lng": 121.386666667,
+          "lat": 29.9875,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-027",
+          "ref": "1443bis-027",
+          "name": "Yanggu Section of Huitong Canal",
+          "nameOriginal": "Yanggu Section of Huitong Canal",
+          "lng": 116.015555556,
+          "lat": 36.1258333333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-015",
+          "ref": "1443bis-015",
+          "name": "Suzhou Section of Jiangnan Canal",
+          "nameOriginal": "Suzhou Section of Jiangnan Canal",
+          "lng": 120.660555556,
+          "lat": 31.1969444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-017",
+          "ref": "1443bis-017",
+          "name": "Nanxun Section of Jiangnan Canal",
+          "nameOriginal": "Nanxun Section of Jiangnan Canal",
+          "lng": 120.427222222,
+          "lat": 30.8805555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-026",
+          "ref": "1443bis-026",
+          "name": "Linqing Section of Huitong Canal",
+          "nameOriginal": "Linqing Section of Huitong Canal",
+          "lng": 115.709722222,
+          "lat": 36.8311111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-029",
+          "ref": "1443bis-029",
+          "name": "Weishan Section of Huitong Canal",
+          "nameOriginal": "Weishan Section of Huitong Canal",
+          "lng": 116.697222222,
+          "lat": 35.0777777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-003",
+          "ref": "1443bis-003",
+          "name": "Zhengzhou Section of Tongji Canal",
+          "nameOriginal": "Zhengzhou Section of Tongji Canal",
+          "lng": 113.636944444,
+          "lat": 34.8936111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-007",
+          "ref": "1443bis-007",
+          "name": "Si County Section of Tongji Canal",
+          "nameOriginal": "Si County Section of Tongji Canal",
+          "lng": 117.919722222,
+          "lat": 33.4972222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-023",
+          "ref": "1443bis-023",
+          "name": "Tongzhou Section of Tonghui Canal",
+          "nameOriginal": "Tongzhou Section of Tonghui Canal",
+          "lng": 116.64,
+          "lat": 39.9091666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-012",
+          "ref": "1443bis-012",
+          "name": "Yangzhou Section of Huaiyang Canal",
+          "nameOriginal": "Yangzhou Section of Huaiyang Canal",
+          "lng": 119.425833333,
+          "lat": 32.7725,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-030",
+          "ref": "1443bis-030",
+          "name": "Taierzhuang Section of Zhong Canal",
+          "nameOriginal": "Taierzhuang Section of Zhong Canal",
+          "lng": 117.730833333,
+          "lat": 34.5580555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-011",
+          "ref": "1443bis-011",
+          "name": "Site of Caoyun Governor’s Mansion",
+          "nameOriginal": "Site of Caoyun Governor’s Mansion",
+          "lng": 119.139722222,
+          "lat": 33.5080555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-014",
+          "ref": "1443bis-014",
+          "name": "Wuxi City Section of Jiangnan Canal",
+          "nameOriginal": "Wuxi City Section of Jiangnan Canal",
+          "lng": 120.309166667,
+          "lat": 31.5611111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-025",
+          "ref": "1443bis-025",
+          "name": "Cangzhou-Dezhou Section of Nan Canal",
+          "nameOriginal": "Cangzhou-Dezhou Section of Nan Canal",
+          "lng": 116.325555556,
+          "lat": 37.6044444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-019",
+          "ref": "1443bis-019",
+          "name": "Shangyu-YuyaoSection of Zhedong Canal",
+          "nameOriginal": "Shangyu-YuyaoSection of Zhedong Canal",
+          "lng": 120.995,
+          "lat": 30.0630555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-005",
+          "ref": "1443bis-005",
+          "name": "Shangqiu Xiayi  Section of Tongji Canal",
+          "nameOriginal": "Shangqiu Xiayi  Section of Tongji Canal",
+          "lng": 115.976388889,
+          "lat": 34.1572222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-013",
+          "ref": "1443bis-013",
+          "name": "Changzhou City Section of Jiangnan Canal",
+          "nameOriginal": "Changzhou City Section of Jiangnan Canal",
+          "lng": 119.944722222,
+          "lat": 31.7791666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-004",
+          "ref": "1443bis-004",
+          "name": "Shangqiu Nanguan Section of Tongji Canal",
+          "nameOriginal": "Shangqiu Nanguan Section of Tongji Canal",
+          "lng": 115.607777778,
+          "lat": 34.3480555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-022",
+          "ref": "1443bis-022",
+          "name": "Old Beijing City Section of Tonghui Canal",
+          "nameOriginal": "Old Beijing City Section of Tonghui Canal",
+          "lng": 116.380833333,
+          "lat": 39.9413888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-016",
+          "ref": "1443bis-016",
+          "name": "Jiaxing-Hangzhou Section of Jiangnan Canal",
+          "nameOriginal": "Jiaxing-Hangzhou Section of Jiangnan Canal",
+          "lng": 120.429166667,
+          "lat": 30.5511111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-018",
+          "ref": "1443bis-018",
+          "name": "Hangzhou Xiaoshan – Shaoxing Section of Zhedong Canal",
+          "nameOriginal": "Hangzhou Xiaoshan – Shaoxing Section of Zhedong Canal",
+          "lng": 120.564166667,
+          "lat": 30.0163888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-024",
+          "ref": "1443bis-024",
+          "name": "Sanchkou Section of Bei Canal and Nana Canal in Tianjin",
+          "nameOriginal": "Sanchkou Section of Bei Canal and Nana Canal in Tianjin",
+          "lng": 117.089722222,
+          "lat": 39.2722222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1443bis-008",
+          "ref": "1443bis-008",
+          "name": "Hua County and Xun County Section of Wei Canal (Yongji Canal)",
+          "nameOriginal": "Hua County and Xun County Section of Wei Canal (Yongji Canal)",
+          "lng": 114.501944444,
+          "lat": 35.6261111111,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1443/",
+      "aggregatePoint": {
+        "lon": 117.56946236554839,
+        "lat": 34.06693548387419
+      }
+    },
+    {
+      "id": "1474",
+      "name": "土司遗址",
+      "nameOriginalZh": "土司遗址",
+      "nameEn": "Tusi Sites",
+      "summary": "这片遗址位于中国西南山区，包括一系列部落领地。这些领地的首领被中央政府任命为“土司”，是这里十三至二十世纪世袭的统治者。土司制度起源于公元前三世纪少数民族地区的王朝统治体系。其目的是为了既保证国家统一的集权管理，又保留少数民族的生活和风俗习惯。湖南老司城，湖北唐崖和贵州海龙屯均属于这片遗址，它是中华文明在元、明两代发展出的这种统治制度的特殊见证。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2015,
+      "secondaryDates": "2015",
+      "criteria": "(ii)(iii)",
+      "areaHectares": 781.28,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 3,
+      "components": [
+        {
+          "id": "whc-1474-002",
+          "ref": "1474-002",
+          "name": "Site of Tangya Tusi Domain",
+          "nameOriginal": "Site of Tangya Tusi Domain",
+          "lng": 109.0052777778,
+          "lat": 29.6905555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1474-001",
+          "ref": "1474-001",
+          "name": "Site of Laosicheng Tusi Domain",
+          "nameOriginal": "Site of Laosicheng Tusi Domain",
+          "lng": 109.9669444444,
+          "lat": 28.9986111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1474-003",
+          "ref": "1474-003",
+          "name": "Site of Hailongtun Tusi Fortress",
+          "nameOriginal": "Site of Hailongtun Tusi Fortress",
+          "lng": 106.8169444444,
+          "lat": 27.8116666667,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1474/",
+      "aggregatePoint": {
+        "lon": 108.59638888886667,
+        "lat": 28.833611111133337
+      }
+    },
+    {
+      "id": "1508",
+      "name": "左江花山岩画文化景观",
+      "nameOriginalZh": "左江花山岩画文化景观",
+      "nameEn": "Zuojiang Huashan Rock Art Cultural Landscape",
+      "summary": "花山岩画位于中国西南边陲地区的陡峭岩壁上。这38处岩画展现的是骆越族人生活和宗教仪式的场景，这些绘制年代可追溯至公元前5世纪至公元2世纪的岩画与其依存的喀斯特地貌、河流和台地一起，使人得以一窥过去在中国南方盛行一时的青铜鼓文化仪式的原貌。这一文化景观如今是这种文化曾经存在的唯一见证。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2016,
+      "secondaryDates": "2016",
+      "criteria": "(iii)",
+      "areaHectares": 6621.6,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 3,
+      "components": [
+        {
+          "id": "whc-1508-002",
+          "ref": "1508-002",
+          "name": "Longhzou County rock art",
+          "nameOriginal": "Longhzou County rock art",
+          "lng": 107.092777778,
+          "lat": 22.3925,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1508-001",
+          "ref": "1508-001",
+          "name": "Ningming and Longzhou County rock art",
+          "nameOriginal": "Ningming and Longzhou County rock art",
+          "lng": 107.031388889,
+          "lat": 22.2555555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1508-003",
+          "ref": "1508-003",
+          "name": "Jiangzhou District, Fusui County rock art",
+          "nameOriginal": "Jiangzhou District, Fusui County rock art",
+          "lng": 107.594166667,
+          "lat": 22.545,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1508/",
+      "aggregatePoint": {
+        "lon": 107.23944444466667,
+        "lat": 22.3976851852
+      }
+    },
+    {
+      "id": "1509",
+      "name": "湖北神农架",
+      "nameOriginalZh": "湖北神农架",
+      "nameEn": "Hubei Shennongjia",
+      "summary": "神农架位于中国中东部湖北省。这处遗产地由两部分构成：西边的神农顶/巴东和东边的老君山。这里有中国中部地区最大的原始森林，是中国大蝾螈、川金丝猴、云豹、金钱豹、亚洲黑熊等许多珍稀动物的栖息地。湖北神农架是中国三大生物多样性中心之一，在19和20世纪期间曾是国际植物收集探险活动的目的地，在植物学研究史上占据重要地位。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 2016,
+      "secondaryDates": "2016",
+      "criteria": "(ix)(x)",
+      "areaHectares": 79624.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 2,
+      "components": [
+        {
+          "id": "whc-1509bis-002",
+          "ref": "1509bis-002",
+          "name": "Laojunshan",
+          "nameOriginal": "Laojunshan",
+          "lng": 110.509166667,
+          "lat": 31.4630555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1509bis-001",
+          "ref": "1509bis-001",
+          "name": "Shennongding",
+          "nameOriginal": "Shennongding",
+          "lng": 110.207777778,
+          "lat": 31.4697222223,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1509/",
+      "aggregatePoint": {
+        "lon": 110.3584722225,
+        "lat": 31.46638888895
+      }
+    },
+    {
+      "id": "1540",
+      "name": "青海可可西里",
+      "nameOriginalZh": null,
+      "nameEn": "Qinghai Hoh Xil",
+      "summary": "Qinghai Hoh Xil, located in the northeastern extremity of the Qinghai-Tibetan Plateau, is the largest and highest plateau in the world. This extensive area of alpine mountains and steppe systems is situated more than 4,500 m above sea level, where sub-zero average temperatures prevail all year-round. The site’s geographical and climatic conditions have nurtured a unique biodiversity. More than one third of the plant species, and all the herbivorous mammals are endemic to the plateau. The property secures the complete migratory route of the Tibetan antelope, one of the endangered large mammals that are endemic to the plateau.",
+      "summaryLanguage": "en",
+      "category": "Natural",
+      "inscribedYear": 2017,
+      "secondaryDates": "2017",
+      "criteria": "(vii)(x)",
+      "areaHectares": 3735632.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1540",
+          "ref": "1540",
+          "name": "Qinghai Hoh Xil",
+          "nameOriginal": "Qinghai Hoh Xil",
+          "lng": 92.4391666667,
+          "lat": 35.3802777778,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1540/",
+      "aggregatePoint": {
+        "lon": 92.4391666667,
+        "lat": 35.3802777778
+      }
+    },
+    {
+      "id": "1541",
+      "name": "鼓浪屿：历史国际社区",
+      "nameOriginalZh": null,
+      "nameEn": "Kulangsu, a Historic International Settlement",
+      "summary": "Kulangsu is a tiny island located on the estuary of the Chiu-lung River, facing the city of Xiamen. With the opening of a commercial port at Xiamen in 1843, and the establishment of the island as an international settlement in 1903, this island off the southern coast of the Chinese empire suddenly became an important window for Sino-foreign exchanges. Kulangsu is an exceptional example of the cultural fusion that emerged from these exchanges, which remain legible in its urban fabric. There is a mixture of different architectural styles including Traditional Southern Fujian Style, Western Classical Revival Style and Veranda Colonial Style. The most exceptional testimony of the fusion of various stylistic influences is a new architectural movement, the Amoy Deco Style, which is a synthesis of the Modernist style of the early 20th century and Art Deco.",
+      "summaryLanguage": "en",
+      "category": "Cultural",
+      "inscribedYear": 2017,
+      "secondaryDates": "2017",
+      "criteria": "(ii)(iv)",
+      "areaHectares": 316.2,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1541",
+          "ref": "1541",
+          "name": "Kulangsu, a Historic International Settlement",
+          "nameOriginal": "Kulangsu, a Historic International Settlement",
+          "lng": 118.0619444444,
+          "lat": 24.4475,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1541/",
+      "aggregatePoint": {
+        "lon": 118.0619444444,
+        "lat": 24.4475
+      }
+    },
+    {
+      "id": "1559",
+      "name": "梵净山",
+      "nameOriginalZh": "梵净山",
+      "nameEn": "Fanjingshan",
+      "summary": "梵净山位于武陵山脉的贵州省境内部分，海拔高度介于500-2570米之间，有着极度丰富的植被和地貌。这处遗产地就像是喀斯特海洋中的一个变质岩岛屿，从第三纪（6500-200万年前）开始起源于这里的诸多动植物以这里为家园。其隔离特性带来了高度的生物多样性，包括特有物种梵净山冷杉和贵州仰鼻猴，以及濒危物种如中国大鲵、林麝和白冠长尾雉。梵净山拥有亚热带地区最大、最接近原始状态的山毛榉林。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 2018,
+      "secondaryDates": "2018",
+      "criteria": "(x)",
+      "areaHectares": 40275.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1559",
+          "ref": "1559",
+          "name": "Fanjingshan",
+          "nameOriginal": "Fanjingshan",
+          "lng": 108.68,
+          "lat": 27.8955555556,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1559/",
+      "aggregatePoint": {
+        "lon": 108.68,
+        "lat": 27.8955555556
+      }
+    },
+    {
+      "id": "1592",
+      "name": "良渚古城遗址",
+      "nameOriginalZh": "良渚古城遗址",
+      "nameEn": "Archaeological Ruins of Liangzhu City",
+      "summary": "位于中国东南沿海长江三角洲的良渚古城遗址（约公元前3300-2300年）向人们展示了新石器时代晚期一个以稻作农业为支撑、具有统一信仰的早期区域性国家。该遗址由4个部分组成：瑶山遗址区、谷口高坝区、平原低坝区和城址区。通过大型土质建筑、城市规划、水利系统以及不同墓葬形式所体现的社会等级制度，这些遗址成为早期城市文明的杰出范例。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2019,
+      "secondaryDates": "2019",
+      "criteria": "(iii)(iv)",
+      "areaHectares": 1433.66,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 4,
+      "components": [
+        {
+          "id": "whc-1592-004",
+          "ref": "1592-004",
+          "name": "城址区",
+          "nameOriginal": "Area of City Site",
+          "lng": 119.990827778,
+          "lat": 30.39555,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1592-001",
+          "ref": "1592-001",
+          "name": "瑶山遗址区",
+          "nameOriginal": "Area of Yaoshan Site",
+          "lng": 120.011941667,
+          "lat": 30.4261083334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1592-002",
+          "ref": "1592-002",
+          "name": "谷口高坝区",
+          "nameOriginal": "Area of High-dam at the Mouth of the Valley",
+          "lng": 119.903608333,
+          "lat": 30.4202777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1592-003",
+          "ref": "1592-003",
+          "name": "平原低坝—山前长堤区",
+          "nameOriginal": "Area of Low-dam on the Plain-Causeway in Front of the Mountains",
+          "lng": 119.949552778,
+          "lat": 30.4035805556,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1592/",
+      "aggregatePoint": {
+        "lon": 119.963982639,
+        "lat": 30.411379166699998
+      }
+    },
+    {
+      "id": "1606",
+      "name": "中国黄（渤）海候鸟栖息地（第二期）",
+      "nameOriginalZh": "中国黄（渤）海候鸟栖息地（第二期）",
+      "nameEn": "Migratory Bird Sanctuaries along the Coast of Yellow Sea-Bohai Gulf of China",
+      "summary": "中国黄（渤）海候鸟栖息地通过了第一期（2019年）和第二期（2024年）的分期申报程序，由十二个组成部分构成，位于世界上最大的潮间带湿地系统中，也是生物多样性最丰富的地区之一。这一自然遗产为400 多种鸟类提供了栖息地。它地处黄海生态区，是东亚-澳大利西亚迁飞通道上不可替代的枢纽，凭借其独特的生态功能成为了候鸟向北/向南迁徙过程中不可或缺的停歇地和中转站。黄海和渤海湾是数百万水鸟迁徙的咽喉瓶颈地带，占东亚-澳大利西亚航道迁徙总量的 10%以上。中国黄（渤）海候鸟栖息地是人与候鸟共享自然遗产案例中的全球典范。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 2019,
+      "secondaryDates": "2019, 2024",
+      "criteria": "(x)",
+      "areaHectares": 292514.35,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 19,
+      "components": [
+        {
+          "id": "whc-1606ter-008",
+          "ref": "1606ter-008",
+          "name": "Migratory Bird Habitat at Nandagang wetland, Cangzou,  Hebei, Province",
+          "nameOriginal": "Migratory Bird Habitat at Nandagang wetland, Cangzou,  Hebei, Province",
+          "lng": 117.491944444,
+          "lat": 38.5030555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-012",
+          "ref": "1606ter-012",
+          "name": "Erdaogou",
+          "nameOriginal": "Erdaogou",
+          "lng": 123.966388889,
+          "lat": 39.7905555555,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-007",
+          "ref": "1606ter-007",
+          "name": "Dawenliu",
+          "nameOriginal": "Dawenliu",
+          "lng": 119.188333333,
+          "lat": 37.6780555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-009",
+          "ref": "1606ter-009",
+          "name": "Jiutou Hill",
+          "nameOriginal": "Jiutou Hill",
+          "lng": 121.141666667,
+          "lat": 38.9366666666,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-011",
+          "ref": "1606ter-011",
+          "name": "Dayang River",
+          "nameOriginal": "Dayang River",
+          "lng": 123.635833333,
+          "lat": 39.8016666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-010",
+          "ref": "1606ter-010",
+          "name": "Snake lsland",
+          "nameOriginal": "Snake lsland",
+          "lng": 120.978333333,
+          "lat": 38.9516666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-017",
+          "ref": "1606ter-017",
+          "name": "Dahaozi Island",
+          "nameOriginal": "Dahaozi Island",
+          "lng": 122.818056111,
+          "lat": 39.0355652777,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-013",
+          "ref": "1606ter-013",
+          "name": "Fantuozi Islet of Guanglu Island",
+          "nameOriginal": "Fantuozi Islet of Guanglu Island",
+          "lng": 122.304047222,
+          "lat": 39.1695361111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-014",
+          "ref": "1606ter-014",
+          "name": "Toutuozi Islet of Gexian Island A",
+          "nameOriginal": "Toutuozi Islet of Gexian Island A",
+          "lng": 122.471031111,
+          "lat": 39.2541833333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-015",
+          "ref": "1606ter-015",
+          "name": "Toutuozi Islet of Gexian Island B",
+          "nameOriginal": "Toutuozi Islet of Gexian Island B",
+          "lng": 122.49575,
+          "lat": 39.2213888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-016",
+          "ref": "1606ter-016",
+          "name": "Toutuozi Islet of Gexian Island C",
+          "nameOriginal": "Toutuozi Islet of Gexian Island C",
+          "lng": 122.505638889,
+          "lat": 39.2934722222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-004",
+          "ref": "1606ter-004",
+          "name": "Old Course of Yellow River Estuary",
+          "nameOriginal": "Old Course of Yellow River Estuary",
+          "lng": 118.739694444,
+          "lat": 38.1094444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-005",
+          "ref": "1606ter-005",
+          "name": "North Part of the Yellow River Estuary",
+          "nameOriginal": "North Part of the Yellow River Estuary",
+          "lng": 119.198611111,
+          "lat": 37.8161111111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-006",
+          "ref": "1606ter-006",
+          "name": "South Part of the Yellow River Estuary",
+          "nameOriginal": "South Part of the Yellow River Estuary",
+          "lng": 119.28,
+          "lat": 37.7705555556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-018",
+          "ref": "1606ter-018",
+          "name": "Southern Lithoherm Belt of Bashao Island A",
+          "nameOriginal": "Southern Lithoherm Belt of Bashao Island A",
+          "lng": 122.748333333,
+          "lat": 39.2248333334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-019",
+          "ref": "1606ter-019",
+          "name": "Southern Lithoherm Belt of Bashao Island B",
+          "nameOriginal": "Southern Lithoherm Belt of Bashao Island B",
+          "lng": 122.784694444,
+          "lat": 39.2228888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-003",
+          "ref": "1606ter-003",
+          "name": "Migratory Bird Habitat at Chongming Dongtan, Shanghai",
+          "nameOriginal": "Migratory Bird Habitat at Chongming Dongtan, Shanghai",
+          "lng": 121.999388889,
+          "lat": 31.5129166667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-001",
+          "ref": "1606ter-001",
+          "name": "Migratory Bird Habitat in the South of Yancheng, Jiangsu",
+          "nameOriginal": "Migratory Bird Habitat in the South of Yancheng, Jiangsu",
+          "lng": 121.016813889,
+          "lat": 32.9319444445,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1606ter-002",
+          "ref": "1606ter-002",
+          "name": "Migratory Bird Habitat in the North of Yancheng, Jiangsu",
+          "nameOriginal": "Migratory Bird Habitat in the North of Yancheng, Jiangsu",
+          "lng": 120.601516667,
+          "lat": 33.5549583333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1606/",
+      "aggregatePoint": {
+        "lon": 121.33505663731579,
+        "lat": 37.88312975146315
+      }
+    },
+    {
+      "id": "1561",
+      "name": "泉州：宋元中国的世界海洋商贸中心",
+      "nameOriginalZh": "泉州：宋元中国的世界海洋商贸中心",
+      "nameEn": "Quanzhou: Emporium of the World in Song-Yuan China",
+      "summary": "该遗址群体现了泉州在宋元时期（公元10-14世纪）作为世界海洋商贸中心的活力，及其与中国腹地的紧密联系。泉州在亚洲海运贸易的这个重要时期蓬勃发展。遗产地包括多座宗教建筑，如始建于公元11世纪的清净寺（中国最早的伊斯兰建筑之一）、伊斯兰教圣墓，以及大量考古遗迹，如行政建筑、具有重要商贸和防御意义的石码头、制瓷和冶铁生产遗址、城市交通网道的构成元素、古桥、宝塔和碑文。在公元10-14世纪的阿拉伯和西方文献中，泉州被称为刺桐。该遗产地还包括一座保留了部分原貌的元代寺庙，以及世界上仅存的摩尼石像。摩尼是摩尼教（又称琐罗亚斯德教）的创始人，该教约于公元6-7世纪传入中国。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2021,
+      "secondaryDates": "2021",
+      "criteria": "(iv)",
+      "areaHectares": 536.08,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 16,
+      "components": [
+        {
+          "id": "whc-1561rev-004",
+          "ref": "1561rev-004",
+          "name": "Shihu Dock",
+          "nameOriginal": "Shihu Dock",
+          "lng": 118.715358333,
+          "lat": 24.8069694444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-001",
+          "ref": "1561rev-001",
+          "name": "The Old City",
+          "nameOriginal": "The Old City",
+          "lng": 118.59,
+          "lat": 24.9056666667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-007",
+          "ref": "1561rev-007",
+          "name": "Anping Bridge",
+          "nameOriginal": "Anping Bridge",
+          "lng": 118.444166667,
+          "lat": 24.7102777778,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-010",
+          "ref": "1561rev-010",
+          "name": "Islamic Tombs",
+          "nameOriginal": "Islamic Tombs",
+          "lng": 118.620555556,
+          "lat": 24.9066916667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-006",
+          "ref": "1561rev-006",
+          "name": "Wanshou Pagoda",
+          "nameOriginal": "Wanshou Pagoda",
+          "lng": 118.672777778,
+          "lat": 24.7224972223,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-009",
+          "ref": "1561rev-009",
+          "name": "Luoyang Bridge",
+          "nameOriginal": "Luoyang Bridge",
+          "lng": 118.676108333,
+          "lat": 24.9544416667,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-005",
+          "ref": "1561rev-005",
+          "name": "Liusheng Pagoda",
+          "nameOriginal": "Liusheng Pagoda",
+          "lng": 118.725305556,
+          "lat": 24.8078305556,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-011",
+          "ref": "1561rev-011",
+          "name": "Statue of Lao Tze",
+          "nameOriginal": "Statue of Lao Tze",
+          "lng": 118.594719444,
+          "lat": 24.947775,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-002",
+          "ref": "1561rev-002",
+          "name": "Site of Shunji Bridge",
+          "nameOriginal": "Site of Shunji Bridge",
+          "lng": 118.583194444,
+          "lat": 24.8932222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-003",
+          "ref": "1561rev-003",
+          "name": "Zhenwu Temple and Estuary Docks",
+          "nameOriginal": "Zhenwu Temple and Estuary Docks",
+          "lng": 118.623888889,
+          "lat": 24.8783333334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-008",
+          "ref": "1561rev-008",
+          "name": "Statue of Mani in Cao'an Temple",
+          "nameOriginal": "Statue of Mani in Cao'an Temple",
+          "lng": 118.529444445,
+          "lat": 24.7733333334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-015",
+          "ref": "1561rev-015",
+          "name": "Sites of Dehua Kilns (Qudougong Kiln)",
+          "nameOriginal": "Sites of Dehua Kilns (Qudougong Kiln)",
+          "lng": 118.251108333,
+          "lat": 25.4897194444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-012",
+          "ref": "1561rev-012",
+          "name": "Jiuri Mountain Wind-Praying Inscriptions",
+          "nameOriginal": "Jiuri Mountain Wind-Praying Inscriptions",
+          "lng": 118.52925,
+          "lat": 24.9523611111,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-013",
+          "ref": "1561rev-013",
+          "name": "Sites of Cizao Kilns (Jinjiaoyishan Kilns)",
+          "nameOriginal": "Sites of Cizao Kilns (Jinjiaoyishan Kilns)",
+          "lng": 118.467777778,
+          "lat": 24.8536083333,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-014",
+          "ref": "1561rev-014",
+          "name": "Sites of Dehua Kilns (Weilin-Neiban Kilns)",
+          "nameOriginal": "Sites of Dehua Kilns (Weilin-Neiban Kilns)",
+          "lng": 118.296525,
+          "lat": 25.4745833334,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1561rev-016",
+          "ref": "1561rev-016",
+          "name": "Xiacaopu Iron Production Site of Qingyang Village in Anxi",
+          "nameOriginal": "Xiacaopu Iron Production Site of Qingyang Village in Anxi",
+          "lng": 117.955555556,
+          "lat": 25.1861111111,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1561/",
+      "aggregatePoint": {
+        "lon": 118.51723350700001,
+        "lat": 24.953963888906248
+      }
+    },
+    {
+      "id": "1665",
+      "name": "普洱景迈山古茶林文化景观",
+      "nameOriginalZh": "普洱景迈山古茶林文化景观",
+      "nameEn": "Cultural Landscape of Old Tea Forests of the Jingmai Mountain in Pu’er",
+      "summary": "该文化景观位于中国云南景迈山，由当地布朗族、傣族民众遵循始于10世纪的实践，历经千余年培育而成。这里是一片茶乡，森林和茶园环绕的多个传统村落掩映在古茶树间。古茶树的传统林下栽培方式，因应山区生态系统和亚热带季风气候的特点，并与当地社区维护的管理体系相结合。人们笃信“茶祖”，他们相信茶树有灵、自然有灵，这里的传统仪式和节庆活动与这一信仰密切相关。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2023,
+      "secondaryDates": "2023",
+      "criteria": "(iii)(v)",
+      "areaHectares": 7167.89,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1665",
+          "ref": "1665",
+          "name": "Cultural Landscape of Old Tea Forests of the Jingmai Mountain in Pu’er",
+          "nameOriginal": "Cultural Landscape of Old Tea Forests of the Jingmai Mountain in Pu’er",
+          "lng": 100.0075,
+          "lat": 22.1841666667,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1665/",
+      "aggregatePoint": {
+        "lon": 100.0075,
+        "lat": 22.1841666667
+      }
+    },
+    {
+      "id": "1638",
+      "name": "巴丹吉林沙漠——沙山湖泊群",
+      "nameOriginalZh": "巴丹吉林沙漠——沙山湖泊群",
+      "nameEn": "Badain Jaran Desert - Towers of Sand and Lakes",
+      "summary": "巴丹吉林沙漠地处阿拉善高原，属中国西北极干旱的温带荒漠地区，是中国第三大沙漠和第二大流动沙漠。该地区以连绵起伏的高大沙山和丘间众多湖泊而闻名，展示了沙漠景观不断变换的地质和地貌特征，令人叹为观止，全球少有沙漠可以比肩。巴丹吉林沙漠的重要标志包括世界最高的固定沙山（相对高度达460米）、最密集的沙漠湖泊、最广阔的鸣沙区域，以及多样的风蚀地貌。如此多样化的景观展示了巴丹吉林沙漠非凡的自然美学价值，代表地球上重要、典型且持续的风沙地貌发展过程，从而也造就了丰富多彩的生物栖息地。",
+      "summaryLanguage": "zh",
+      "category": "Natural",
+      "inscribedYear": 2024,
+      "secondaryDates": "2024",
+      "criteria": "(vii)(viii)",
+      "areaHectares": 726291.41,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1638",
+          "ref": "1638",
+          "name": "Badain Jaran Desert - Towers of Sand and Lakes",
+          "nameOriginal": "Badain Jaran Desert - Towers of Sand and Lakes",
+          "lng": 102.2894444444,
+          "lat": 39.8897222222,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1638/",
+      "aggregatePoint": {
+        "lon": 102.2894444444,
+        "lat": 39.8897222222
+      }
+    },
+    {
+      "id": "1714",
+      "name": "北京中轴线：中国理想都城秩序的杰作",
+      "nameOriginalZh": "北京中轴线：中国理想都城秩序的杰作",
+      "nameEn": "Beijing Central Axis: A Building Ensemble Exhibiting the Ideal Order of the Chinese Capital",
+      "summary": "北京中轴线位于北京老城的中心，呈南北走向，由古代皇家宫苑建筑、古代皇家祭祀建筑、古代城市管理设施、国家礼仪和公共建筑以及居中道路遗存等5大类15个遗产构成要素共同组成组成。它们共同见证了北京城从帝国王都到现代首都的历史变革，并展现了中国城市规划传统。其选址、布局、城市规划、道路和设计，整体展现了中国古籍《考工记》所载的理想都城规划范式。这一地区位于两条平行河流之间，已有约3000年的人类聚居历史，而中轴线本身起源于定都北方的元朝（1271-1368年）。中轴线上的许多古建筑兴建于明朝（1368-1644年），完善于清朝（1635-1912年）。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2024,
+      "secondaryDates": "2024",
+      "criteria": "(iii)(iv)",
+      "areaHectares": 589.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1714",
+          "ref": "1714",
+          "name": "Beijing Central Axis: A Building Ensemble Exhibiting the Ideal Order of the Chinese Capital",
+          "nameOriginal": "Beijing Central Axis: A Building Ensemble Exhibiting the Ideal Order of the Chinese Capital",
+          "lng": 116.3913888889,
+          "lat": 39.9072222222,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1714/",
+      "aggregatePoint": {
+        "lon": 116.3913888889,
+        "lat": 39.9072222222
+      }
+    },
+    {
+      "id": "1736",
+      "name": "西夏陵",
+      "nameOriginalZh": "西夏陵",
+      "nameEn": "Xixia Imperial Tombs",
+      "summary": "西夏陵位于中国宁夏回族自治区、贺兰山南段东麓，是西夏王朝的皇室陵园，包括9座帝王陵墓、271座陪葬墓、5.7公顷北端建筑群以及32处防洪工程遗址。西夏王朝于1032年由党项人建立，一直延续至1227年被成吉思汗的蒙古军队灭亡。王朝扼守古丝绸之路要道，其效法中原王朝制度，形成以佛教信仰为核心、多元文化并存的文明。该遗址生动展现了西夏王朝的宗教与社会政治传统。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2025,
+      "secondaryDates": "2025",
+      "criteria": "(ii)(iii)",
+      "areaHectares": 3899.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 1,
+      "components": [
+        {
+          "id": "whc-1736",
+          "ref": "1736",
+          "name": "Xixia Imperial Tombs",
+          "nameOriginal": "Xixia Imperial Tombs",
+          "lng": 105.9711111111,
+          "lat": 38.4158333333,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1736/",
+      "aggregatePoint": {
+        "lon": 105.9711111111,
+        "lat": 38.4158333333
+      }
+    },
+    {
+      "id": "1765",
+      "name": "景德镇手工瓷业遗存",
+      "nameOriginalZh": "景德镇手工瓷业遗存",
+      "nameEn": "Jingdezhen Handicraft Porcelain Industry Sites",
+      "summary": "该系列遗产展示了景德镇10-19世纪手工制瓷业的发展历程，其对中国乃至世界制瓷产业、技术、艺术和贸易产生了深远影响。遗产由5个部分组成，完整体现从原料开采加工到制瓷生产的全过程；以及大规模、集约化生产活动在空间和社会层面的组织方式。瓷业生产中心既有御窑，也有民窑，同时还有行业会馆、祠庙等瓷业社会组织。景德镇还是制瓷技术的重要创新中心，创烧出青花瓷、粉彩瓷等新品类，并发展出高岭土与瓷石混合使用的“二元配方”工艺。景德镇出产品质卓越的瓷器，特别是青花瓷及纹样享誉全球，其艺术风格在世界各地受到研究和仿效，也是中华文化与艺术的重要象征。",
+      "summaryLanguage": "zh",
+      "category": "Cultural",
+      "inscribedYear": 2026,
+      "secondaryDates": "2026",
+      "criteria": "(ii)(iii)(iv)",
+      "areaHectares": 1979.0,
+      "inDanger": false,
+      "countries": [
+        "China"
+      ],
+      "isoCodes": [
+        "CN"
+      ],
+      "transboundary": false,
+      "declaredComponentCount": 5,
+      "components": [
+        {
+          "id": "whc-1765-002",
+          "ref": "1765-002",
+          "name": "Hutian Ancient Kiln Site",
+          "nameOriginal": "Hutian Ancient Kiln Site",
+          "lng": 117.243333333,
+          "lat": 29.2863888889,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1765-005",
+          "ref": "1765-005",
+          "name": "Jiaotan Firewood Production Area",
+          "nameOriginal": "Jiaotan Firewood Production Area",
+          "lng": 117.170833333,
+          "lat": 29.5844444444,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1765-003",
+          "ref": "1765-003",
+          "name": "Gaoling Porcelain Clay Mining Site",
+          "nameOriginal": "Gaoling Porcelain Clay Mining Site",
+          "lng": 117.509166667,
+          "lat": 29.4866666666,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1765-001",
+          "ref": "1765-001",
+          "name": "Town Area Porcelain Production Center",
+          "nameOriginal": "Town Area Porcelain Production Center",
+          "lng": 117.201944444,
+          "lat": 29.2972222222,
+          "hasPosition": true
+        },
+        {
+          "id": "whc-1765-004",
+          "ref": "1765-004",
+          "name": "Changling Porcelain Stone Mining Site",
+          "nameOriginal": "Changling Porcelain Stone Mining Site",
+          "lng": 117.584722222,
+          "lat": 29.5625,
+          "hasPosition": true
+        }
+      ],
+      "sourceUrl": "https://whc.unesco.org/en/list/1765/",
+      "aggregatePoint": {
+        "lon": 117.34199999980001,
+        "lat": 29.44344444442
+      }
+    }
+  ]
+}

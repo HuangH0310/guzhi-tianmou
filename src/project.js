@@ -1,6 +1,7 @@
 import { demoSites, demoSource } from "./demoData.js";
 import { parseGeoJson, assertWorkload, validSiteId } from "./geodata.js";
 import { referenceSites } from "./referenceSites.js";
+import { heritageSitesForIds, openHeritageSource } from "./openHeritage.js";
 
 export const LAYER_FILE_LIMIT = 15 * 1024 * 1024;
 export const PROJECT_FILE_LIMIT = 100 * 1024 * 1024;
@@ -43,8 +44,23 @@ export function replaceDataset(project, kind, features, source) {
   return { ...project, datasets, notes, sources: { ...project.sources, [kind]: { ...source, count: features.length } } };
 }
 
+export function appendOpenHeritage(project, componentIds) {
+  const proposed = heritageSitesForIds(componentIds);
+  const existing = new Map(project.datasets.sites.map((site) => [site.id, site]));
+  const additions = proposed.filter((site) => !existing.has(site.id));
+  const conflicts = proposed.filter((site) => existing.has(site.id) && (existing.get(site.id).lng !== site.lng || existing.get(site.id).lat !== site.lat)).map((site) => site.id);
+  if (!additions.length) return { project, added: 0, existing: proposed.length, conflicts };
+  if (project.datasets.sites.length + additions.length > 5000) throw new Error("加入后超过 5,000 处，请先拆分研究项目。");
+  const previous = project.sources.sites;
+  const citation = `${openHeritageSource.attribution}；${openHeritageSource.datasetUrl}；${openHeritageSource.license}；原始快照 SHA-256 ${openHeritageSource.rawSha256}`;
+  const citations = [previous.citation || "", ...(previous.sha256 ? [`追加前文件 ${previous.name}；SHA-256 ${previous.sha256}`] : [])];
+  if (!citations.some((line) => line.includes(citation))) citations.push(citation);
+  const source = { ...previous, name: "项目点位 + UNESCO 开放遗产档案", sha256: "", timing: "unknown", importedAt: new Date().toISOString(), citation: citations.filter(Boolean).join("\n") };
+  return { project: replaceDataset(project, "sites", [...project.datasets.sites, ...additions], source), added: additions.length, existing: proposed.length - additions.length, conflicts };
+}
+
 export function asGeoJson(kind, features) {
-  return { type: "FeatureCollection", features: kind === "sites" ? features.map((s) => ({ type: "Feature", id: s.id, geometry: { type: "Point", coordinates: [s.lng, s.lat] }, properties: { name: s.name, period: s.period, site_type: s.type, location: s.location, source: s.recordSource, is_demo: Boolean(s.isDemo), elevation_m: s.elevation_m, slope_deg: s.slope_deg, aspect_deg: s.aspect_deg, tpi: s.tpi, terrain_source: s.terrainSource, precision_m: s.precision_m } })) : features };
+  return { type: "FeatureCollection", features: kind === "sites" ? features.map((s) => ({ type: "Feature", id: s.id, geometry: { type: "Point", coordinates: [s.lng, s.lat] }, properties: { name: s.name, period: s.period, site_type: s.type, location: s.location, source: s.recordSource, is_demo: Boolean(s.isDemo), elevation_m: s.elevation_m, slope_deg: s.slope_deg, aspect_deg: s.aspect_deg, tpi: s.tpi, terrain_source: s.terrainSource, precision_m: s.precision_m, ...(s.heritage ? { heritage: s.heritage } : {}) } })) : features };
 }
 
 export function serializeProject(project) {

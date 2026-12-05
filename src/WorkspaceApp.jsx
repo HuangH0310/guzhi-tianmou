@@ -4,12 +4,14 @@ import { get, set } from "idb-keyval";
 import { Map, Landmark, Database, ChartNoAxesCombined, ShieldCheck, Box, Search, Upload, ChevronRight, ArrowUpRight, MapPin, Layers, Menu, X, Check, CircleAlert, Download, ExternalLink, Users, Thermometer } from "lucide-react";
 import { HeritageMap } from "./HeritageMap.jsx";
 import { analyzeSites, historicalDistance } from "./geodata.js";
-import { emptyProject, fmt, download, asGeoJson, replaceDataset, restoreStoredProject, appendReferenceSites } from "./project.js";
+import { emptyProject, fmt, download, asGeoJson, replaceDataset, restoreStoredProject, appendReferenceSites, appendOpenHeritage } from "./project.js";
 import { heritagePhotographs } from "./referenceSites.js";
 import { DataCenter } from "./DataCenter.jsx";
 import { ResearchView } from "./ResearchView.jsx";
 import { ProtectionView } from "./ProtectionView.jsx";
 import { workspaceRoute, reconstructionRoute } from "./reconstruction.js";
+import { findHeritagePhoto } from "./openHeritage.js";
+import { SiteSourceDetails } from "./SiteSourceDetails.jsx";
 
 const ReconstructionView = lazy(() => import("./ReconstructionView.jsx"));
 const CommunityView = lazy(() => import("./CommunityView.jsx"));
@@ -29,8 +31,9 @@ function hashPage() { return workspaceRoute(window.location.hash).page; }
 
 function SiteDetail({ site, onResearch, onReconstruct }) {
   if (!site) return <div className="empty-inline">没有匹配的遗址</div>;
-  const photograph = heritagePhotographs.find((item) => item.siteId === site.id);
-  return <div className="site-detail">{photograph && <div className="detail-photo"><img src={photograph.previewUrl} alt={photograph.description} /><span>{photograph.capturedOn}</span></div>}{photograph && <a className="detail-real-photo-credit" href={photograph.sourceUrl} target="_blank" rel="noreferrer">{photograph.credit} · {photograph.license} ↗</a>}<div className="detail-content"><span className={`badge ${site.isDemo ? "amber" : "green"}`}>遗址档案</span><h2>{siteName(site)}</h2><p className="muted">{site.period} <span className="dot-separator">·</span> {site.type}</p><div className="location-line"><MapPin size={14} />{site.location}</div><div className="coordinate">{site.lng.toFixed(5)}° E / {site.lat.toFixed(5)}° N</div><dl className="detail-metrics"><div><dt>已导入水系距离</dt><dd>{fmt(site.waterDistanceKm, " km")}</dd></div><div><dt>地表高程</dt><dd>{fmt(site.elevation_m, " m")}</dd></div><div><dt>地形坡度</dt><dd>{fmt(site.slope_deg, "°")}</dd></div><div><dt>坐标精度</dt><dd>{fmt(site.precision_m, " m")}</dd></div></dl><div className="detail-actions"><button className="button primary" onClick={onResearch}>选址研究 <ArrowUpRight size={15} /></button><button className="button" onClick={onReconstruct}><Box size={16} />三维档案</button></div></div></div>;
+  const openPhoto = findHeritagePhoto(site);
+  const photograph = heritagePhotographs.find((item) => item.siteId === site.id) || (openPhoto && { ...openPhoto, previewUrl: openPhoto.url, credit: openPhoto.author });
+  return <div className="site-detail">{photograph && <div className="detail-photo"><img src={photograph.previewUrl} alt={photograph.description} /><span>{photograph.capturedOn}</span></div>}{photograph && <a className="detail-real-photo-credit" href={photograph.sourceUrl} target="_blank" rel="noreferrer">{photograph.credit} · {photograph.license} ↗</a>}<div className="detail-content"><span className={`badge ${site.isDemo ? "amber" : "green"}`}>遗址档案</span><h2>{siteName(site)}</h2><p className="muted">{site.period} <span className="dot-separator">·</span> {site.type}</p><div className="location-line"><MapPin size={14} />{site.location}</div><div className="coordinate">{site.lng.toFixed(5)}° E / {site.lat.toFixed(5)}° N</div><dl className="detail-metrics"><div><dt>已导入水系距离</dt><dd>{fmt(site.waterDistanceKm, " km")}</dd></div><div><dt>地表高程</dt><dd>{fmt(site.elevation_m, " m")}</dd></div><div><dt>地形坡度</dt><dd>{fmt(site.slope_deg, "°")}</dd></div><div><dt>坐标精度</dt><dd>{fmt(site.precision_m, " m")}</dd></div></dl><SiteSourceDetails site={site} /><div className="detail-actions"><button className="button primary" onClick={onResearch}>选址研究 <ArrowUpRight size={15} /></button><button className="button" onClick={onReconstruct}><Box size={16} />三维档案</button></div></div></div>;
 }
 
 function MapView({ sites, selectedSite, datasets, layers, setLayers, onSelectSite, onOpenSiteModel, navigate }) {
@@ -107,7 +110,7 @@ export function App() {
         {page === "reconstruction" && <Suspense fallback={<div className="empty-inline">加载三维工作区…</div>}><ReconstructionView sites={allSites} selectedId={selectedId || selectedSite?.id} onSelectSite={onSelectSite} onMap={() => { resetFilters(); navigate("map"); }} /></Suspense>}
         {page === "community" && <Suspense fallback={<div className="empty-inline">加载公众共建…</div>}><CommunityView sites={allSites} selectedId={selectedId || selectedSite?.id} onSelectSite={onSelectSite} onMap={() => { resetFilters(); navigate("map"); }} onReconstruction={() => navigate("reconstruction")} /></Suspense>}
         {page === "environment" && <Suspense fallback={<div className="empty-inline">加载环境总览…</div>}><EnvironmentView sites={allSites} onData={() => navigate("data")} /></Suspense>}
-        {page === "data" && <DataCenter project={project} saveStatus={saveStatus} onImport={onImport} onMetadata={metadata} onRestore={restore} onLoadReference={() => { if (storageWarning) throw new Error("本地存档异常，先恢复有效备份再追加点位。"); const result = appendReferenceSites(project); setProject(result.project); return result.added; }} onReset={() => restore(emptyProject())} />}
+        {page === "data" && <DataCenter project={project} saveStatus={saveStatus} onImport={onImport} onMetadata={metadata} onRestore={restore} onLoadReference={() => { if (storageWarning) throw new Error("本地存档异常，先恢复有效备份再追加点位。"); const result = appendReferenceSites(project); setProject(result.project); return result.added; }} onLoadHeritage={(ids) => { if (storageWarning) throw new Error("本地存档异常，先恢复有效备份再追加记录。"); const result = appendOpenHeritage(project, ids); setProject(result.project); return result; }} onViewSite={(id) => { setSelectedId(id); resetFilters(); navigate("map"); }} onReset={() => restore(emptyProject())} />}
       </>}</main><footer className="app-footer"><span><CircleAlert size={12} />研究辅助 · 不替代考古与规划论证</span><a href="https://github.com/archesproject/arches" target="_blank" rel="noreferrer">开源遗产 GIS 参考 <ExternalLink size={11} /></a></footer>
     </div></div>;
 }

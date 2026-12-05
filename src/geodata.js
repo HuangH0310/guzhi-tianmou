@@ -1,6 +1,7 @@
 import { pointToLineDistance } from "@turf/point-to-line-distance";
 import { booleanPointInPolygon } from "@turf/boolean-point-in-polygon";
 import { buffer } from "@turf/buffer";
+import { parseHeritageProvenance } from "./heritageProvenance.js";
 
 const MAX_FEATURES = 5000;
 const RESERVED_IDS = new Set([...Object.getOwnPropertyNames(Object.prototype), "prototype"]);
@@ -91,6 +92,7 @@ export function parseGeoJson(text, kind, { allowEmpty = false } = {}) {
         tpi: numeric(properties.tpi, -10000, 10000),
         terrainSource: property(properties, ["terrain_source"], "未注明地形来源"),
         precision_m: numeric(properties.precision_m, 0, 100000),
+        ...(properties.heritage == null ? {} : { heritage: parseHeritageProvenance(properties.heritage, lng, lat) }),
       });
       return;
     }
